@@ -1,0 +1,260 @@
+/* eQaida Part 2: extra styles for the sign tables, stopping strips, bridge pages and help boxes */
+.ytab{display:flex;flex-direction:column;align-items:center}
+.ygrid{width:100%}
+.ytab>.ygrid+.ygrid{border-top:0}
+.yc{display:grid;place-items:center}
+.yp{display:inline-grid;position:relative;direction:rtl;white-space:nowrap;vertical-align:middle;font-feature-settings:"liga" 0}
+.yp>.yg{grid-area:1/1}
+.yp>.yg.base{color:#1F1E1B}
+.yp .ysk{color:#C3BBAA}
+.yc>.yp{font-family:'Noto Naskh Arabic',serif;font-weight:700;font-size:21pt;line-height:1}
+.yc.sm>.yp{font-size:15pt}
+.yj{position:absolute;left:4%;right:4%;top:100%;height:.42em;overflow:visible;pointer-events:none}
+.yj path{fill:none;stroke:#7048E8;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.yjoin{display:inline-flex;align-items:center;gap:1.4mm;direction:rtl;margin-inline-start:1.4mm;vertical-align:middle}
+.yjoin i{font-style:normal;color:var(--gold);font-weight:800}
+.yjoin b{direction:ltr}
+.yjoin .yp .yj{top:calc(100% - .05em)}
+.yorn{display:grid;place-items:center;color:var(--gold);font-size:13pt}
+.ytip{font-size:9pt;line-height:1.3;color:var(--muted);background:#F3EEE1;border-radius:1.6mm;padding:1.1mm 2.2mm;margin:0 0 2mm}
+.yline{text-align:center;color:var(--deep);font-size:10.2pt;font-weight:600;margin:1.4mm 0}
+.yh{font-family:'Montserrat',sans-serif;font-weight:800;color:var(--deep);text-align:center;font-size:12.5pt;margin:2.4mm 0 1.4mm}
+.ystop{border:.35mm solid #E7BDB8;background:#FFF8F6;border-radius:2.4mm;padding:1.4mm 2.2mm 1.8mm;margin:2mm 0 0}
+.ysh{display:flex;align-items:center;gap:2mm}
+.ysi{background:#D64545;color:#fff;font:800 6.2pt 'Montserrat',sans-serif;padding:.5mm 1.3mm;border-radius:1mm;letter-spacing:.06em}
+.ysh b{font-family:'Montserrat',sans-serif;font-size:9.4pt;color:var(--deep)}
+.ysr{font-size:8.6pt;line-height:1.28;margin:.5mm 0;color:var(--ink)}
+.ysg{display:grid;grid-template-columns:repeat(3,1fr);gap:1mm 1.6mm;margin-top:1mm}
+.ysp{display:flex;align-items:center;justify-content:center;gap:1mm;direction:rtl;background:#fff;border:.25mm solid #EED8D4;border-radius:1.4mm;padding:0 1mm;position:relative;min-width:0;cursor:pointer}
+.ysn{direction:ltr;font:800 6.2pt 'Montserrat',sans-serif;color:#fff;background:var(--deep);border-radius:50%;width:3.7mm;height:3.7mm;display:grid;place-items:center;flex:none;position:absolute;top:.5mm;left:.6mm}
+.ysw{font-family:'Noto Naskh Arabic',serif;font-weight:700;font-size:12pt;line-height:1.75;white-space:nowrap}
+.ysw.yst{color:#B42318}
+.ysa{color:#B42318;font-weight:800;font-size:9pt}
+.ytag{font:800 5.4pt 'Montserrat',sans-serif;color:#fff;background:#7048E8;border-radius:99px;padding:.3mm 1.1mm;text-transform:uppercase;direction:ltr;letter-spacing:.04em}
+.ytag.bounce{background:#C2410C}.ytag.hold{background:#0E8A43}.ytag.nose{background:#1C6FD1}
+.ysp{flex-wrap:wrap;padding:0 4.6mm}
+.ysp .ybr{flex-basis:100%;height:0}
+.ysp .ytag{margin:-1.4mm 0 .7mm}
+.ymq{display:flex;align-items:center;justify-content:center;gap:3mm;font-size:9.4pt;color:var(--muted);margin:1.2mm 0 .6mm}
+.ysigns{display:grid;grid-template-columns:repeat(5,1fr);gap:1mm;margin:1mm 0 1.4mm}
+.ysigns div{background:#fff;border:.3mm solid #D9D1BC;border-radius:1.6mm;text-align:center;padding:.4mm .6mm 1mm;position:relative}
+.ysigns .n{position:absolute;top:.5mm;left:.8mm;font:800 6pt 'Montserrat',sans-serif;color:var(--muted)}
+.ysigns .ar{font-size:1.25em;line-height:1.5;color:var(--deep);display:block}
+.ysigns small{display:block;font-size:6.6pt;line-height:1.15;color:var(--ink)}
+.ybism{font-family:'Amiri',serif;font-weight:700;direction:rtl;text-align:center;color:var(--deep);font-size:13.5pt;line-height:1.7;margin-top:1mm}
+.ysl{display:flex;align-items:center;gap:2mm;direction:rtl;background:var(--paper);border:.3mm solid #D9D1BC;border-radius:1.6mm;padding:0 2.4mm;margin:.8mm 0;position:relative;cursor:pointer}
+.ysln{direction:ltr;font:800 7pt 'Montserrat',sans-serif;color:#fff;background:var(--green);border-radius:50%;width:4.6mm;height:4.6mm;display:grid;place-items:center;flex:none}
+.yslt{font-family:'Noto Naskh Arabic',serif;font-weight:700;font-size:15pt;line-height:1.8}
+.aye{color:var(--gold);font-family:'Amiri',serif}
+.yfat{font-size:14.5pt;line-height:2}
+/* help boxes */
+.yhx{display:flex;flex-direction:column;gap:2vh;min-height:100%;justify-content:center;align-items:center;padding:1vh 0}
+.yhbig{display:flex;align-items:center;gap:3vw;flex-wrap:wrap;justify-content:center}
+.yhbig>.xar{font-size:min(15vh,130px);line-height:1.5;color:#14231D}
+.yhbig>b{font-size:clamp(26px,6vh,54px);color:#0B6B45;font-family:'Source Sans 3',sans-serif}
+.ytags{display:flex;gap:6px}
+.ytags .ytag{font-size:12px;padding:3px 10px}
+.yhstop{display:flex;align-items:center;gap:12px;background:#FFF1EF;border:1px solid #F3C4BE;border-radius:14px;padding:4px 14px}
+.yhstop .xar{font-size:min(8vh,64px);line-height:1.5;color:#B42318}
+.yhstop b{font-size:clamp(20px,4vh,32px);color:#B42318}
+.yhstop .ysi{font-size:11px;padding:3px 7px}
+.yhinfo{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;max-width:1040px}
+.yhk{background:#fff;border:1px solid #E1E7E3;border-radius:14px;padding:10px 14px;max-width:440px;flex:1 1 280px}
+.yhk h4{margin:0 0 4px;font-size:16px;color:#0B6B45}
+.yhk p{margin:3px 0;font-size:15px;line-height:1.4;color:#14231D}
+.yhk .xar{font-size:1.3em}
+.ybd{display:flex;direction:rtl;gap:8px;flex-wrap:wrap;justify-content:center}
+.ybp,.ybw{display:flex;flex-direction:column;align-items:center;background:#fff;border:1px solid #E1E7E3;border-radius:12px;padding:0 10px 6px;min-width:60px}
+.ybp .xar{font-size:min(6vh,44px);line-height:1.55}
+.ybp b,.ybw b{direction:ltr;font-size:16px;color:#0B6B45}
+.ybp small{font-size:12px;color:#6E6A60;font-weight:700}
+.ybp.sil{opacity:.45}
+.ybgap{width:12px}
+.ybw .xar{font-size:min(5vh,34px);line-height:1.6}
+@media screen and (max-width:700px){ .yhbig>.xar{font-size:min(11vh,84px)} .yhk{flex-basis:100%} .ybp{min-width:48px;padding:0 6px 4px} }
+/* the Part 1 / Part 2 switch in the toolbar */
+#bookSw{text-decoration:none}
+
+.ysg2{font-family:'Noto Naskh Arabic',serif;font-weight:700;font-size:1.6em;line-height:1.25}
+.yfq{text-align:center;font-size:8.6pt;color:var(--muted);margin:0 0 1.2mm;font-style:italic}
+.yc>.hs{top:auto;bottom:.5mm;right:auto;left:.5mm;width:3.4mm;height:3.4mm;opacity:.9}
+.yc>.hs svg{width:2.4mm;height:2.4mm}
+.ysk{color:#C3BBAA}
+.ytash span{display:block}
+.ytash{font-size:14pt!important;line-height:1.72!important}
+
+/* help box (new) */
+.yh2{display:flex;flex-direction:column;align-items:center;gap:1.8vh;height:100%;overflow:auto;padding:1vh 4px 2vh;box-sizing:border-box}
+.yh2>:first-child{margin-top:auto}.yh2>:last-child{margin-bottom:auto}
+.yh2key{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;direction:rtl}
+.yh2key>span{color:#fff;font:700 13px 'Source Sans 3',sans-serif;padding:3px 12px;border-radius:999px}
+.yh2top{display:flex;align-items:center;gap:3vw;flex-wrap:wrap;justify-content:center;direction:rtl}
+.yh2top>.yp{font:700 min(13vh,116px)/1.45 'Noto Naskh Arabic',serif}
+.yh2top.ystp>.yp{font-size:min(10vh,90px)}
+.yh2top>b{direction:ltr;font:800 clamp(26px,5.6vh,50px) 'Source Sans 3',sans-serif;color:#0B3D2E}
+.yh2top.ystp>b{color:#C92A2A}
+.yh2sb{display:inline-flex;align-items:center;gap:6px;background:#C92A2A;color:#fff;font:800 14px Montserrat,sans-serif;padding:6px 12px;border-radius:10px;letter-spacing:.06em;animation:ystopIn .5s cubic-bezier(.2,.9,.3,1.4)}
+.yh2sb svg{width:20px;height:20px}
+@keyframes ystopIn{from{transform:scale(.4) rotate(-20deg);opacity:0}}
+.yts{display:flex;direction:rtl;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 8px;max-width:1100px}
+.yt{display:flex;flex-direction:column;align-items:center;background:#fff;border-radius:18px;box-shadow:0 6px 20px rgba(11,61,46,.11);padding:2px 18px 10px;opacity:0;transform:translateY(16px) scale(.85);transition:opacity .4s,transform .5s cubic-bezier(.2,.9,.3,1.35)}
+.yt.on{opacity:1;transform:none}
+.yt>.yp{font:700 min(8vh,60px)/1.7 'Noto Naskh Arabic',serif}
+.yt>.yp .yj{top:calc(100% - .32em);height:.36em}
+.yt>.yp .yj path{stroke-width:2.6;stroke-dasharray:1 1;stroke-dashoffset:1;transition:stroke-dashoffset .55s .25s}
+.yt>.yp .yj .yjh{stroke-dasharray:none;opacity:0;transition:opacity .2s .75s}
+.yt.on>.yp .yj path{stroke-dashoffset:0}
+.yt.on>.yp .yj .yjh{opacity:1}
+.yt>b{direction:ltr;font:800 clamp(18px,3vh,26px) 'Source Sans 3',sans-serif;color:#0B3D2E;margin-top:4px}
+.yt.chg{box-shadow:0 0 0 3px #C92A2A,0 6px 20px rgba(201,42,42,.25)}
+.yt.chg.on{animation:ychg 1s .2s 2}
+.yt.chg>b{color:#C92A2A}
+@keyframes ychg{50%{transform:scale(1.08)}}
+.ytplus{font:800 22px Montserrat,sans-serif;color:#C9A227;font-style:normal;opacity:0;transition:opacity .3s}
+.ytplus.sp{width:14px}
+.ytplus.on{opacity:1}
+.yeq{font-style:normal;font:800 clamp(20px,3.4vh,30px) 'Source Sans 3',sans-serif;color:#C9A227;direction:ltr;opacity:0;transform:translateX(-10px);transition:.4s;margin-inline-start:6px}
+.yeq b{color:#0B6B45}
+.yeq.on{opacity:1;transform:none}
+.yrs{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:1100px;width:100%}
+.yr{display:flex;align-items:center;gap:14px;background:#fff;border-radius:16px;padding:10px 16px;box-shadow:0 4px 14px rgba(11,61,46,.08);border-left:5px solid var(--c);flex:1 1 300px;max-width:540px}
+.yr .ys{flex:none;width:62px;height:62px;border-radius:14px;background:color-mix(in srgb,var(--c) 11%,#fff);color:var(--c);display:grid;place-items:center;font:700 30px/1 'Noto Naskh Arabic',serif}
+.yr .ys svg{width:34px;height:34px}
+.yr h4{margin:0;font:800 15px Montserrat,sans-serif;color:var(--c)}
+.yr p{margin:3px 0 6px;font-size:16.5px;line-height:1.35;color:#14231D}
+.yx{display:flex;gap:6px;flex-wrap:wrap;direction:rtl;align-items:center}
+.yx>span{display:flex;align-items:center;gap:7px;background:#F6F4EE;border-radius:10px;padding:0 10px}
+.yx>span>.yp{font:700 24px/1.7 'Noto Naskh Arabic',serif}
+.yx b{direction:ltr;font-size:15px;color:#0B3D2E}
+.yx em{font-style:normal;color:#C92A2A;font-weight:800}
+.yx>span.hl{background:#FFE9E7}
+.yrstop{max-width:760px;flex-basis:100%}
+.xbtn.stopon{background:#C92A2A!important;border-color:#C92A2A!important;color:#fff!important}
+.xbtn svg{vertical-align:-4px}
+@media screen and (max-width:700px){ .yh2top>.yp{font-size:min(11vh,80px)} .yt{padding:0 10px 8px;border-radius:14px} .yt>.yp{font-size:min(7vh,42px)} .yr{flex-basis:100%;padding:8px 12px} .yr .ys{width:48px;height:48px;font-size:24px} .yr p{font-size:15px} }
+
+/* help box v3: word → Break it → Explain step by step */
+.yh3{display:flex;flex-direction:column;align-items:center;gap:1.6vh;height:100%;overflow:auto;padding:1vh 6px 2vh;box-sizing:border-box}
+.yh3>:first-child{margin-top:auto}.yh3>:last-child{margin-bottom:auto}
+.ycap{min-height:0;display:none;align-items:center;gap:12px;background:#0B3D2E;color:#fff;border-radius:16px;padding:10px 18px;max-width:900px;font-size:clamp(17px,2.6vh,23px);line-height:1.35;box-shadow:0 6px 18px rgba(11,61,46,.18)}
+.m-explain .ycap{display:flex}
+.ycn2{flex:none;background:#C9A227;color:#0B3D2E;font:800 13px Montserrat,sans-serif;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.yct b{color:#FFE08A}.yct .ycapr{color:#8CE99A;font-size:1.15em}
+.ycstop{display:inline-flex;align-items:center;gap:4px;background:#C92A2A;border-radius:8px;padding:2px 8px;font:800 12px Montserrat,sans-serif;vertical-align:2px}
+.ycstop svg{width:15px;height:15px}
+.yhst{position:relative;display:flex;flex-direction:column;align-items:center;width:100%}
+.ywd{display:flex;align-items:center;gap:22px;direction:rtl}
+.ywd>.yp{font:700 min(16vh,140px)/1.5 'Noto Naskh Arabic',serif}
+.m-break .ywd,.m-explain .ywd{display:none}
+.ygs{display:none;direction:rtl;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:18px 26px}
+.m-break .ygs,.m-explain .ygs{display:flex}
+.ygplus{font:800 34px Montserrat,sans-serif;color:#C9A227;font-style:normal;align-self:center;margin-top:-60px;opacity:.25;transition:opacity .3s}
+.ygplus.on{opacity:1}
+.ygplus.sp{margin-left:14px;margin-right:14px}
+.yldr{display:none;flex-direction:column;align-items:center;gap:6px}
+.m-break .yldr,.m-explain .yldr{display:flex}
+.ylr{display:flex;align-items:center;gap:10px;direction:ltr;font:800 clamp(18px,2.8vh,24px) 'Source Sans 3',sans-serif;color:#0B3D2E;opacity:0;transform:translateY(6px);transition:.35s}
+.ylr.on{opacity:1;transform:none}
+.ylr span{background:#fff;border-radius:999px;padding:2px 14px;box-shadow:0 2px 8px rgba(11,61,46,.1)}
+.ylr i{font-style:normal;color:#C9A227;font-family:Montserrat,sans-serif}
+.ylr b{background:#0B6B45;color:#fff;border-radius:999px;padding:2px 16px}
+.ylr.now b{box-shadow:0 0 0 3px #F59F00}
+.m-break .ylr:not(:last-child) b{background:#2F7D5B}
+.ygp{display:flex;flex-direction:column;align-items:center;gap:54px}
+.ycds{display:flex;direction:rtl;gap:10px;align-items:stretch}
+.ycd{display:flex;flex-direction:column;align-items:center;background:#fff;border-radius:18px;box-shadow:0 6px 18px rgba(11,61,46,.12);padding:4px 16px 12px;min-width:120px;transition:box-shadow .3s,transform .3s;animation:ycdIn .45s both}
+@keyframes ycdIn{from{opacity:0;transform:translateY(12px)}}
+.ycd.sil{opacity:.55}
+.ycg{border-radius:14px;padding:0 8px;transition:box-shadow .3s}
+.ycg>.yp{font:700 min(13vh,104px)/1.6 'Noto Naskh Arabic',serif}
+.ycn{font:800 15px 'Source Sans 3',sans-serif;color:#0B3D2E}
+.ycs{display:flex;align-items:center;gap:6px;margin-top:4px;font-size:14px!important;border:2px solid transparent;border-radius:999px;padding:0 10px 0 4px;background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--c);font:800 13px 'Source Sans 3',sans-serif;white-space:nowrap;transition:box-shadow .3s}
+.ycm .yp{font:700 34px/1.45 'Noto Naskh Arabic',serif}
+.ycb{font:800 clamp(17px,2.6vh,22px) 'Source Sans 3',sans-serif;color:#0B6B45;margin-top:6px}
+.ycd.ring{box-shadow:0 0 0 4px #F59F00,0 6px 22px rgba(245,159,0,.35);transform:translateY(-4px)}
+.ycg.ring{box-shadow:0 0 0 3px #F59F00}
+.ycs.ring{box-shadow:0 0 0 3px #F59F00;animation:yring 1s ease-in-out 2}
+@keyframes yring{50%{transform:scale(1.12)}}
+.m-explain .ycd .ycb{visibility:hidden}
+.m-explain.fin .ycd .ycb{visibility:visible}
+.ypl{opacity:0;background:#0B6B45;color:#fff;font:800 clamp(20px,3vh,28px) 'Source Sans 3',sans-serif;border-radius:999px;padding:4px 22px;direction:ltr;transform:scale(.6);transition:opacity .3s .35s,transform .4s .35s cubic-bezier(.2,.9,.3,1.5)}
+.ypl.on{opacity:1;transform:none}
+.yar{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.yar path{fill:none;stroke:#7048E8;stroke-width:3;stroke-linecap:round}
+.yar path.an{stroke-dasharray:1 1;stroke-dashoffset:1;animation:ydraw .5s .05s forwards}
+@keyframes ydraw{to{stroke-dashoffset:0}}
+.yread{text-align:center}
+.yread>b{font:800 clamp(24px,5vh,46px) 'Source Sans 3',sans-serif;color:#0B3D2E;direction:ltr;display:block}
+.m-explain .yread{visibility:hidden}.m-explain.fin .yread{visibility:visible}
+.ywhy{display:inline-flex;align-items:center;gap:6px;color:#C92A2A;font-weight:700;font-size:16px;margin:4px 0 0}
+.ywhy svg{width:18px;height:18px}
+.yh3 .yrs{display:none}.m-break .yrs{display:flex}
+.ywd .yh2sb{font-size:13px}
+@media screen and (max-width:700px){ .ywd>.yp{font-size:min(12vh,90px)} .ycd{min-width:70px;padding:2px 8px 8px;border-radius:14px} .ycg>.yp{font-size:min(8vh,52px)} .ycs{font-size:11px;padding:0 7px 0 2px} .ycm .yp{font-size:20px} .ycn{font-size:13px} .ygp{gap:44px} .ycap{font-size:16px;padding:8px 12px} }
+.yh3.one .yread{display:none}
+.m-word .yread{display:block!important}
+.yh3>*{flex-shrink:0}
+@media screen and (max-width:700px){ .ycap{flex-wrap:wrap;gap:6px} }
+@media screen and (max-width:700px){ .ygplus{font-size:26px;margin-top:-40px} .ylr{font-size:16px;gap:6px} .ylr span,.ylr b{padding:1px 9px} }
+.yp.yplain{font-feature-settings:normal}
+
+/* Arabic only: the teacher says the names, the sounds and the joining (18 Nov 2026) */
+.yh3 .yh2key,.yh3 .yread,.yh3 .ycn,.yh3 .ycs,.yh3 .ycb,.yh3 .ypl,.yh3 .yldr,.yh3 .yrs,.yh3 .yar,.yh3 .ywhy{display:none!important}
+.yh3 .ygp{gap:0}
+.yh3 .ycd{padding:6px 18px 10px;min-width:110px}
+.yh3 .ycg>.yp{font-size:min(16vh,128px)}
+.yh3 .ygplus{margin-top:0;font-size:46px;opacity:1}
+.m-explain .ygplus{opacity:.2}.m-explain .ygplus.on{opacity:1}
+.m-explain .ycap{background:transparent;box-shadow:none;padding:0}
+.ycn2{font-size:15px}
+.ycg.sgr{box-shadow:0 0 0 4px var(--rc,#F59F00);animation:yring 1s ease-in-out 2}
+.m-explain.fin .ywd{display:flex;margin-top:10px}
+.ywd>.yp{font-size:min(20vh,170px)}
+@media screen and (max-width:700px){ .yh3 .ycd{min-width:76px;padding:4px 10px 8px} .yh3 .ycg>.yp{font-size:min(10vh,64px)} .yh3 .ygplus{font-size:32px} .ywd>.yp{font-size:min(14vh,104px)} }
+.yh3 .yhst{margin-top:auto;margin-bottom:auto}
+.m-explain .ycap{margin-top:auto}.m-explain .yhst{margin-top:0}
+@media screen and (max-width:700px){ .yh3 .ycd{min-width:0;padding:2px 8px 6px;border-radius:12px} .yh3 .ycg>.yp{font-size:min(9vh,50px)} .yh3 .ycg{padding:0 2px} .yh3 .ycds{gap:6px} .yh3 .ygs{gap:12px 6px} .yh3 .ygplus{font-size:24px} }
+
+/* "+" buttons: the teacher clicks to join two parts */
+.yh3 .ygplus{appearance:none;border:0;cursor:pointer;width:52px;height:52px;border-radius:50%;background:#C9A227;color:#fff;font:800 34px/52px Montserrat,sans-serif;padding:0;box-shadow:0 4px 12px rgba(201,162,39,.4);transition:transform .15s,box-shadow .15s;animation:yplusIn 1.6s ease-in-out infinite;flex:none}
+.yh3 .ygplus:hover{transform:scale(1.12);box-shadow:0 6px 18px rgba(201,162,39,.55)}
+.yh3 .ygplus:active{transform:scale(.94)}
+@keyframes yplusIn{50%{box-shadow:0 0 0 8px rgba(201,162,39,.18),0 4px 12px rgba(201,162,39,.4)}}
+.m-explain .ygplus{animation:none;opacity:.35;cursor:default}
+.ymc{cursor:pointer;background:#FFFBEB;box-shadow:0 0 0 3px #C9A227,0 6px 18px rgba(11,61,46,.12)}
+.ymc.pop{animation:ymcPop .45s cubic-bezier(.2,.9,.3,1.5)}
+@keyframes ymcPop{from{transform:scale(.7)}}
+.ygs.all .ymc{box-shadow:0 0 0 4px #0B6B45,0 8px 24px rgba(11,107,69,.25)}
+@media screen and (max-width:700px){ .yh3 .ygplus{width:38px;height:38px;font-size:26px;line-height:38px} }
+
+/* joining arrow under the cards (Break it and Explain) */
+.yjn{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.yjn path{fill:none;stroke:#E8590C;stroke-width:4;stroke-linecap:round}
+.yjn path.an{stroke-dasharray:1 1;stroke-dashoffset:1;animation:ydraw .6s .1s forwards}
+.m-break .ygs,.m-explain .ygs{padding-bottom:58px}
+.m-word .yjn{display:none}
+
+/* one frame round the boxes that are read together */
+.yh3 .ycds.multi{padding:8px;border:3px solid transparent;border-radius:24px;transition:border-color .3s,background .3s}
+.yh3 .ycds.multi.yfr{border-color:#E8590C;background:rgba(232,89,12,.07)}
+.yh3 .ycds.multi.yfr.now{animation:yfrPop .5s cubic-bezier(.2,.9,.3,1.4)}
+@keyframes yfrPop{40%{transform:scale(1.04)}}
+@media screen and (max-width:700px){ .yh3 .ycds.multi{padding:4px;border-radius:16px} }
+.m-explain.fin.allm .ywd{display:none!important}
+.m-explain.fin.allm .ymc .ycg>.yp{font-size:min(20vh,160px)}
+
+/* Explain, last step: the word when we stop on it */
+.ywq{display:none;align-items:center;gap:22px;direction:rtl;background:#FFF5F5;border:4px solid #C92A2A;border-radius:24px;padding:4px 28px;animation:ymcPop .45s cubic-bezier(.2,.9,.3,1.5)}
+.ywq>.yp{font:700 min(20vh,160px)/1.5 'Noto Naskh Arabic',serif}
+.m-explain.wq .ywq{display:flex}
+.m-explain.wq .ygs,.m-explain.wq .ywd,.m-explain.wq .yjn{display:none!important}
+@media screen and (max-width:700px){ .ywq>.yp{font-size:min(13vh,92px)} .ywq{padding:2px 14px;gap:10px} }
+
+/* letters we do not read: light, with a red line through them */
+.yh3 .ycd.sil .ycg{position:relative}
+.yh3 .ycd.sil .ycg::after{content:"";position:absolute;left:6%;right:6%;top:50%;height:5px;margin-top:-2px;background:#C92A2A;border-radius:3px;transform:rotate(-38deg);opacity:.9}
+.yh3 .ycd.sil .yp>.yg{color:#B8B2A6!important}
+/* the circle round the sign that is read now */
+.ysgring{position:absolute;border:4px solid var(--rc,#F59F00);border-radius:50%;pointer-events:none;box-shadow:0 0 0 3px rgba(255,255,255,.7);animation:ysrIn .5s cubic-bezier(.2,.9,.3,1.5),ysrPulse 1.2s .5s ease-in-out 2}
+@keyframes ysrIn{from{transform:scale(1.8);opacity:0}}
+@keyframes ysrPulse{50%{transform:scale(1.15)}}

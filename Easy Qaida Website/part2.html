@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0C3B2C">
 <title>eQaida Part 2 — Interactive</title>
-<link href="fonts/fonts.css" rel="stylesheet">
-<link href="practice.css?v=1116220000" rel="stylesheet">
+<link href="fonts/fonts.css?v=4" rel="stylesheet">
+<link href="practice.css?v=1119100000" rel="stylesheet">
+<link href="wordhelp.css?v=1119100000" rel="stylesheet">
 <style>
 @page{size:148mm 210mm;margin:0}
 :root{
@@ -499,235 +500,6 @@ button{touch-action:manipulation}
   .fbtn:hover{transform:none}
 }
 
-/* eQaida Part 2: extra styles for the sign tables, stopping strips, bridge pages and help boxes */
-.ytab{display:flex;flex-direction:column;align-items:center}
-.ygrid{width:100%}
-.ytab>.ygrid+.ygrid{border-top:0}
-.yc{display:grid;place-items:center}
-.yp{display:inline-grid;position:relative;direction:rtl;white-space:nowrap;vertical-align:middle;font-feature-settings:"liga" 0}
-.yp>.yg{grid-area:1/1}
-.yp>.yg.base{color:#1F1E1B}
-.yp .ysk{color:#C3BBAA}
-.yc>.yp{font-family:'Noto Naskh Arabic',serif;font-weight:700;font-size:21pt;line-height:1}
-.yc.sm>.yp{font-size:15pt}
-.yj{position:absolute;left:4%;right:4%;top:100%;height:.42em;overflow:visible;pointer-events:none}
-.yj path{fill:none;stroke:#7048E8;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
-.yjoin{display:inline-flex;align-items:center;gap:1.4mm;direction:rtl;margin-inline-start:1.4mm;vertical-align:middle}
-.yjoin i{font-style:normal;color:var(--gold);font-weight:800}
-.yjoin b{direction:ltr}
-.yjoin .yp .yj{top:calc(100% - .05em)}
-.yorn{display:grid;place-items:center;color:var(--gold);font-size:13pt}
-.ytip{font-size:9pt;line-height:1.3;color:var(--muted);background:#F3EEE1;border-radius:1.6mm;padding:1.1mm 2.2mm;margin:0 0 2mm}
-.yline{text-align:center;color:var(--deep);font-size:10.2pt;font-weight:600;margin:1.4mm 0}
-.yh{font-family:'Montserrat',sans-serif;font-weight:800;color:var(--deep);text-align:center;font-size:12.5pt;margin:2.4mm 0 1.4mm}
-.ystop{border:.35mm solid #E7BDB8;background:#FFF8F6;border-radius:2.4mm;padding:1.4mm 2.2mm 1.8mm;margin:2mm 0 0}
-.ysh{display:flex;align-items:center;gap:2mm}
-.ysi{background:#D64545;color:#fff;font:800 6.2pt 'Montserrat',sans-serif;padding:.5mm 1.3mm;border-radius:1mm;letter-spacing:.06em}
-.ysh b{font-family:'Montserrat',sans-serif;font-size:9.4pt;color:var(--deep)}
-.ysr{font-size:8.6pt;line-height:1.28;margin:.5mm 0;color:var(--ink)}
-.ysg{display:grid;grid-template-columns:repeat(3,1fr);gap:1mm 1.6mm;margin-top:1mm}
-.ysp{display:flex;align-items:center;justify-content:center;gap:1mm;direction:rtl;background:#fff;border:.25mm solid #EED8D4;border-radius:1.4mm;padding:0 1mm;position:relative;min-width:0;cursor:pointer}
-.ysn{direction:ltr;font:800 6.2pt 'Montserrat',sans-serif;color:#fff;background:var(--deep);border-radius:50%;width:3.7mm;height:3.7mm;display:grid;place-items:center;flex:none;position:absolute;top:.5mm;left:.6mm}
-.ysw{font-family:'Noto Naskh Arabic',serif;font-weight:700;font-size:12pt;line-height:1.75;white-space:nowrap}
-.ysw.yst{color:#B42318}
-.ysa{color:#B42318;font-weight:800;font-size:9pt}
-.ytag{font:800 5.4pt 'Montserrat',sans-serif;color:#fff;background:#7048E8;border-radius:99px;padding:.3mm 1.1mm;text-transform:uppercase;direction:ltr;letter-spacing:.04em}
-.ytag.bounce{background:#C2410C}.ytag.hold{background:#0E8A43}.ytag.nose{background:#1C6FD1}
-.ysp{flex-wrap:wrap;padding:0 4.6mm}
-.ysp .ybr{flex-basis:100%;height:0}
-.ysp .ytag{margin:-1.4mm 0 .7mm}
-.ymq{display:flex;align-items:center;justify-content:center;gap:3mm;font-size:9.4pt;color:var(--muted);margin:1.2mm 0 .6mm}
-.ysigns{display:grid;grid-template-columns:repeat(5,1fr);gap:1mm;margin:1mm 0 1.4mm}
-.ysigns div{background:#fff;border:.3mm solid #D9D1BC;border-radius:1.6mm;text-align:center;padding:.4mm .6mm 1mm;position:relative}
-.ysigns .n{position:absolute;top:.5mm;left:.8mm;font:800 6pt 'Montserrat',sans-serif;color:var(--muted)}
-.ysigns .ar{font-size:1.25em;line-height:1.5;color:var(--deep);display:block}
-.ysigns small{display:block;font-size:6.6pt;line-height:1.15;color:var(--ink)}
-.ybism{font-family:'Amiri',serif;font-weight:700;direction:rtl;text-align:center;color:var(--deep);font-size:13.5pt;line-height:1.7;margin-top:1mm}
-.ysl{display:flex;align-items:center;gap:2mm;direction:rtl;background:var(--paper);border:.3mm solid #D9D1BC;border-radius:1.6mm;padding:0 2.4mm;margin:.8mm 0;position:relative;cursor:pointer}
-.ysln{direction:ltr;font:800 7pt 'Montserrat',sans-serif;color:#fff;background:var(--green);border-radius:50%;width:4.6mm;height:4.6mm;display:grid;place-items:center;flex:none}
-.yslt{font-family:'Noto Naskh Arabic',serif;font-weight:700;font-size:15pt;line-height:1.8}
-.aye{color:var(--gold);font-family:'Amiri',serif}
-.yfat{font-size:14.5pt;line-height:2}
-/* help boxes */
-.yhx{display:flex;flex-direction:column;gap:2vh;min-height:100%;justify-content:center;align-items:center;padding:1vh 0}
-.yhbig{display:flex;align-items:center;gap:3vw;flex-wrap:wrap;justify-content:center}
-.yhbig>.xar{font-size:min(15vh,130px);line-height:1.5;color:#14231D}
-.yhbig>b{font-size:clamp(26px,6vh,54px);color:#0B6B45;font-family:'Source Sans 3',sans-serif}
-.ytags{display:flex;gap:6px}
-.ytags .ytag{font-size:12px;padding:3px 10px}
-.yhstop{display:flex;align-items:center;gap:12px;background:#FFF1EF;border:1px solid #F3C4BE;border-radius:14px;padding:4px 14px}
-.yhstop .xar{font-size:min(8vh,64px);line-height:1.5;color:#B42318}
-.yhstop b{font-size:clamp(20px,4vh,32px);color:#B42318}
-.yhstop .ysi{font-size:11px;padding:3px 7px}
-.yhinfo{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;max-width:1040px}
-.yhk{background:#fff;border:1px solid #E1E7E3;border-radius:14px;padding:10px 14px;max-width:440px;flex:1 1 280px}
-.yhk h4{margin:0 0 4px;font-size:16px;color:#0B6B45}
-.yhk p{margin:3px 0;font-size:15px;line-height:1.4;color:#14231D}
-.yhk .xar{font-size:1.3em}
-.ybd{display:flex;direction:rtl;gap:8px;flex-wrap:wrap;justify-content:center}
-.ybp,.ybw{display:flex;flex-direction:column;align-items:center;background:#fff;border:1px solid #E1E7E3;border-radius:12px;padding:0 10px 6px;min-width:60px}
-.ybp .xar{font-size:min(6vh,44px);line-height:1.55}
-.ybp b,.ybw b{direction:ltr;font-size:16px;color:#0B6B45}
-.ybp small{font-size:12px;color:#6E6A60;font-weight:700}
-.ybp.sil{opacity:.45}
-.ybgap{width:12px}
-.ybw .xar{font-size:min(5vh,34px);line-height:1.6}
-@media screen and (max-width:700px){ .yhbig>.xar{font-size:min(11vh,84px)} .yhk{flex-basis:100%} .ybp{min-width:48px;padding:0 6px 4px} }
-/* the Part 1 / Part 2 switch in the toolbar */
-#bookSw{text-decoration:none}
-
-.ysg2{font-family:'Noto Naskh Arabic',serif;font-weight:700;font-size:1.6em;line-height:1.25}
-.yfq{text-align:center;font-size:8.6pt;color:var(--muted);margin:0 0 1.2mm;font-style:italic}
-.yc>.hs{top:auto;bottom:.5mm;right:auto;left:.5mm;width:3.4mm;height:3.4mm;opacity:.9}
-.yc>.hs svg{width:2.4mm;height:2.4mm}
-.ysk{color:#C3BBAA}
-.ytash span{display:block}
-.ytash{font-size:14pt!important;line-height:1.72!important}
-
-/* help box (new) */
-.yh2{display:flex;flex-direction:column;align-items:center;gap:1.8vh;height:100%;overflow:auto;padding:1vh 4px 2vh;box-sizing:border-box}
-.yh2>:first-child{margin-top:auto}.yh2>:last-child{margin-bottom:auto}
-.yh2key{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;direction:rtl}
-.yh2key>span{color:#fff;font:700 13px 'Source Sans 3',sans-serif;padding:3px 12px;border-radius:999px}
-.yh2top{display:flex;align-items:center;gap:3vw;flex-wrap:wrap;justify-content:center;direction:rtl}
-.yh2top>.yp{font:700 min(13vh,116px)/1.45 'Noto Naskh Arabic',serif}
-.yh2top.ystp>.yp{font-size:min(10vh,90px)}
-.yh2top>b{direction:ltr;font:800 clamp(26px,5.6vh,50px) 'Source Sans 3',sans-serif;color:#0B3D2E}
-.yh2top.ystp>b{color:#C92A2A}
-.yh2sb{display:inline-flex;align-items:center;gap:6px;background:#C92A2A;color:#fff;font:800 14px Montserrat,sans-serif;padding:6px 12px;border-radius:10px;letter-spacing:.06em;animation:ystopIn .5s cubic-bezier(.2,.9,.3,1.4)}
-.yh2sb svg{width:20px;height:20px}
-@keyframes ystopIn{from{transform:scale(.4) rotate(-20deg);opacity:0}}
-.yts{display:flex;direction:rtl;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 8px;max-width:1100px}
-.yt{display:flex;flex-direction:column;align-items:center;background:#fff;border-radius:18px;box-shadow:0 6px 20px rgba(11,61,46,.11);padding:2px 18px 10px;opacity:0;transform:translateY(16px) scale(.85);transition:opacity .4s,transform .5s cubic-bezier(.2,.9,.3,1.35)}
-.yt.on{opacity:1;transform:none}
-.yt>.yp{font:700 min(8vh,60px)/1.7 'Noto Naskh Arabic',serif}
-.yt>.yp .yj{top:calc(100% - .32em);height:.36em}
-.yt>.yp .yj path{stroke-width:2.6;stroke-dasharray:1 1;stroke-dashoffset:1;transition:stroke-dashoffset .55s .25s}
-.yt>.yp .yj .yjh{stroke-dasharray:none;opacity:0;transition:opacity .2s .75s}
-.yt.on>.yp .yj path{stroke-dashoffset:0}
-.yt.on>.yp .yj .yjh{opacity:1}
-.yt>b{direction:ltr;font:800 clamp(18px,3vh,26px) 'Source Sans 3',sans-serif;color:#0B3D2E;margin-top:4px}
-.yt.chg{box-shadow:0 0 0 3px #C92A2A,0 6px 20px rgba(201,42,42,.25)}
-.yt.chg.on{animation:ychg 1s .2s 2}
-.yt.chg>b{color:#C92A2A}
-@keyframes ychg{50%{transform:scale(1.08)}}
-.ytplus{font:800 22px Montserrat,sans-serif;color:#C9A227;font-style:normal;opacity:0;transition:opacity .3s}
-.ytplus.sp{width:14px}
-.ytplus.on{opacity:1}
-.yeq{font-style:normal;font:800 clamp(20px,3.4vh,30px) 'Source Sans 3',sans-serif;color:#C9A227;direction:ltr;opacity:0;transform:translateX(-10px);transition:.4s;margin-inline-start:6px}
-.yeq b{color:#0B6B45}
-.yeq.on{opacity:1;transform:none}
-.yrs{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:1100px;width:100%}
-.yr{display:flex;align-items:center;gap:14px;background:#fff;border-radius:16px;padding:10px 16px;box-shadow:0 4px 14px rgba(11,61,46,.08);border-left:5px solid var(--c);flex:1 1 300px;max-width:540px}
-.yr .ys{flex:none;width:62px;height:62px;border-radius:14px;background:color-mix(in srgb,var(--c) 11%,#fff);color:var(--c);display:grid;place-items:center;font:700 30px/1 'Noto Naskh Arabic',serif}
-.yr .ys svg{width:34px;height:34px}
-.yr h4{margin:0;font:800 15px Montserrat,sans-serif;color:var(--c)}
-.yr p{margin:3px 0 6px;font-size:16.5px;line-height:1.35;color:#14231D}
-.yx{display:flex;gap:6px;flex-wrap:wrap;direction:rtl;align-items:center}
-.yx>span{display:flex;align-items:center;gap:7px;background:#F6F4EE;border-radius:10px;padding:0 10px}
-.yx>span>.yp{font:700 24px/1.7 'Noto Naskh Arabic',serif}
-.yx b{direction:ltr;font-size:15px;color:#0B3D2E}
-.yx em{font-style:normal;color:#C92A2A;font-weight:800}
-.yx>span.hl{background:#FFE9E7}
-.yrstop{max-width:760px;flex-basis:100%}
-.xbtn.stopon{background:#C92A2A!important;border-color:#C92A2A!important;color:#fff!important}
-.xbtn svg{vertical-align:-4px}
-@media screen and (max-width:700px){ .yh2top>.yp{font-size:min(11vh,80px)} .yt{padding:0 10px 8px;border-radius:14px} .yt>.yp{font-size:min(7vh,42px)} .yr{flex-basis:100%;padding:8px 12px} .yr .ys{width:48px;height:48px;font-size:24px} .yr p{font-size:15px} }
-
-/* help box v3: word → Break it → Explain step by step */
-.yh3{display:flex;flex-direction:column;align-items:center;gap:1.6vh;height:100%;overflow:auto;padding:1vh 6px 2vh;box-sizing:border-box}
-.yh3>:first-child{margin-top:auto}.yh3>:last-child{margin-bottom:auto}
-.ycap{min-height:0;display:none;align-items:center;gap:12px;background:#0B3D2E;color:#fff;border-radius:16px;padding:10px 18px;max-width:900px;font-size:clamp(17px,2.6vh,23px);line-height:1.35;box-shadow:0 6px 18px rgba(11,61,46,.18)}
-.m-explain .ycap{display:flex}
-.ycn2{flex:none;background:#C9A227;color:#0B3D2E;font:800 13px Montserrat,sans-serif;border-radius:999px;padding:4px 10px;white-space:nowrap}
-.yct b{color:#FFE08A}.yct .ycapr{color:#8CE99A;font-size:1.15em}
-.ycstop{display:inline-flex;align-items:center;gap:4px;background:#C92A2A;border-radius:8px;padding:2px 8px;font:800 12px Montserrat,sans-serif;vertical-align:2px}
-.ycstop svg{width:15px;height:15px}
-.yhst{position:relative;display:flex;flex-direction:column;align-items:center;width:100%}
-.ywd{display:flex;align-items:center;gap:22px;direction:rtl}
-.ywd>.yp{font:700 min(16vh,140px)/1.5 'Noto Naskh Arabic',serif}
-.m-break .ywd,.m-explain .ywd{display:none}
-.ygs{display:none;direction:rtl;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:18px 26px}
-.m-break .ygs,.m-explain .ygs{display:flex}
-.ygplus{font:800 34px Montserrat,sans-serif;color:#C9A227;font-style:normal;align-self:center;margin-top:-60px;opacity:.25;transition:opacity .3s}
-.ygplus.on{opacity:1}
-.ygplus.sp{margin-left:14px;margin-right:14px}
-.yldr{display:none;flex-direction:column;align-items:center;gap:6px}
-.m-break .yldr,.m-explain .yldr{display:flex}
-.ylr{display:flex;align-items:center;gap:10px;direction:ltr;font:800 clamp(18px,2.8vh,24px) 'Source Sans 3',sans-serif;color:#0B3D2E;opacity:0;transform:translateY(6px);transition:.35s}
-.ylr.on{opacity:1;transform:none}
-.ylr span{background:#fff;border-radius:999px;padding:2px 14px;box-shadow:0 2px 8px rgba(11,61,46,.1)}
-.ylr i{font-style:normal;color:#C9A227;font-family:Montserrat,sans-serif}
-.ylr b{background:#0B6B45;color:#fff;border-radius:999px;padding:2px 16px}
-.ylr.now b{box-shadow:0 0 0 3px #F59F00}
-.m-break .ylr:not(:last-child) b{background:#2F7D5B}
-.ygp{display:flex;flex-direction:column;align-items:center;gap:54px}
-.ycds{display:flex;direction:rtl;gap:10px;align-items:stretch}
-.ycd{display:flex;flex-direction:column;align-items:center;background:#fff;border-radius:18px;box-shadow:0 6px 18px rgba(11,61,46,.12);padding:4px 16px 12px;min-width:120px;transition:box-shadow .3s,transform .3s;animation:ycdIn .45s both}
-@keyframes ycdIn{from{opacity:0;transform:translateY(12px)}}
-.ycd.sil{opacity:.5}
-.ycg{border-radius:14px;padding:0 8px;transition:box-shadow .3s}
-.ycg>.yp{font:700 min(13vh,104px)/1.6 'Noto Naskh Arabic',serif}
-.ycn{font:800 15px 'Source Sans 3',sans-serif;color:#0B3D2E}
-.ycs{display:flex;align-items:center;gap:6px;margin-top:4px;font-size:14px!important;border:2px solid transparent;border-radius:999px;padding:0 10px 0 4px;background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--c);font:800 13px 'Source Sans 3',sans-serif;white-space:nowrap;transition:box-shadow .3s}
-.ycm .yp{font:700 34px/1.45 'Noto Naskh Arabic',serif}
-.ycb{font:800 clamp(17px,2.6vh,22px) 'Source Sans 3',sans-serif;color:#0B6B45;margin-top:6px}
-.ycd.ring{box-shadow:0 0 0 4px #F59F00,0 6px 22px rgba(245,159,0,.35);transform:translateY(-4px)}
-.ycg.ring{box-shadow:0 0 0 3px #F59F00}
-.ycs.ring{box-shadow:0 0 0 3px #F59F00;animation:yring 1s ease-in-out 2}
-@keyframes yring{50%{transform:scale(1.12)}}
-.m-explain .ycd .ycb{visibility:hidden}
-.m-explain.fin .ycd .ycb{visibility:visible}
-.ypl{opacity:0;background:#0B6B45;color:#fff;font:800 clamp(20px,3vh,28px) 'Source Sans 3',sans-serif;border-radius:999px;padding:4px 22px;direction:ltr;transform:scale(.6);transition:opacity .3s .35s,transform .4s .35s cubic-bezier(.2,.9,.3,1.5)}
-.ypl.on{opacity:1;transform:none}
-.yar{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
-.yar path{fill:none;stroke:#7048E8;stroke-width:3;stroke-linecap:round}
-.yar path.an{stroke-dasharray:1 1;stroke-dashoffset:1;animation:ydraw .5s .05s forwards}
-@keyframes ydraw{to{stroke-dashoffset:0}}
-.yread{text-align:center}
-.yread>b{font:800 clamp(24px,5vh,46px) 'Source Sans 3',sans-serif;color:#0B3D2E;direction:ltr;display:block}
-.m-explain .yread{visibility:hidden}.m-explain.fin .yread{visibility:visible}
-.ywhy{display:inline-flex;align-items:center;gap:6px;color:#C92A2A;font-weight:700;font-size:16px;margin:4px 0 0}
-.ywhy svg{width:18px;height:18px}
-.yh3 .yrs{display:none}.m-break .yrs{display:flex}
-.ywd .yh2sb{font-size:13px}
-@media screen and (max-width:700px){ .ywd>.yp{font-size:min(12vh,90px)} .ycd{min-width:70px;padding:2px 8px 8px;border-radius:14px} .ycg>.yp{font-size:min(8vh,52px)} .ycs{font-size:11px;padding:0 7px 0 2px} .ycm .yp{font-size:20px} .ycn{font-size:13px} .ygp{gap:44px} .ycap{font-size:16px;padding:8px 12px} }
-.yh3.one .yread{display:none}
-.m-word .yread{display:block!important}
-.yh3>*{flex-shrink:0}
-@media screen and (max-width:700px){ .ycap{flex-wrap:wrap;gap:6px} }
-@media screen and (max-width:700px){ .ygplus{font-size:26px;margin-top:-40px} .ylr{font-size:16px;gap:6px} .ylr span,.ylr b{padding:1px 9px} }
-.yp.yplain{font-feature-settings:normal}
-
-/* Arabic only: the teacher says the names, the sounds and the joining (18 Nov 2026) */
-.yh3 .yh2key,.yh3 .yread,.yh3 .ycn,.yh3 .ycs,.yh3 .ycb,.yh3 .ypl,.yh3 .yldr,.yh3 .yrs,.yh3 .yar,.yh3 .ywhy{display:none!important}
-.yh3 .ygp{gap:0}
-.yh3 .ycd{padding:6px 18px 10px;min-width:110px}
-.yh3 .ycg>.yp{font-size:min(16vh,128px)}
-.yh3 .ygplus{margin-top:0;font-size:46px;opacity:1}
-.m-explain .ygplus{opacity:.2}.m-explain .ygplus.on{opacity:1}
-.m-explain .ycap{background:transparent;box-shadow:none;padding:0}
-.ycn2{font-size:15px}
-.ycg.sgr{box-shadow:0 0 0 4px var(--rc,#F59F00);animation:yring 1s ease-in-out 2}
-.m-explain.fin .ywd{display:flex;margin-top:10px}
-.ywd>.yp{font-size:min(20vh,170px)}
-@media screen and (max-width:700px){ .yh3 .ycd{min-width:76px;padding:4px 10px 8px} .yh3 .ycg>.yp{font-size:min(10vh,64px)} .yh3 .ygplus{font-size:32px} .ywd>.yp{font-size:min(14vh,104px)} }
-.yh3 .yhst{margin-top:auto;margin-bottom:auto}
-.m-explain .ycap{margin-top:auto}.m-explain .yhst{margin-top:0}
-@media screen and (max-width:700px){ .yh3 .ycd{min-width:0;padding:2px 8px 6px;border-radius:12px} .yh3 .ycg>.yp{font-size:min(9vh,50px)} .yh3 .ycg{padding:0 2px} .yh3 .ycds{gap:6px} .yh3 .ygs{gap:12px 6px} .yh3 .ygplus{font-size:24px} }
-
-/* "+" buttons: the teacher clicks to join two parts */
-.yh3 .ygplus{appearance:none;border:0;cursor:pointer;width:52px;height:52px;border-radius:50%;background:#C9A227;color:#fff;font:800 34px/52px Montserrat,sans-serif;padding:0;box-shadow:0 4px 12px rgba(201,162,39,.4);transition:transform .15s,box-shadow .15s;animation:yplusIn 1.6s ease-in-out infinite;flex:none}
-.yh3 .ygplus:hover{transform:scale(1.12);box-shadow:0 6px 18px rgba(201,162,39,.55)}
-.yh3 .ygplus:active{transform:scale(.94)}
-@keyframes yplusIn{50%{box-shadow:0 0 0 8px rgba(201,162,39,.18),0 4px 12px rgba(201,162,39,.4)}}
-.m-explain .ygplus{animation:none;opacity:.35;cursor:default}
-.ymc{cursor:pointer;background:#FFFBEB;box-shadow:0 0 0 3px #C9A227,0 6px 18px rgba(11,61,46,.12)}
-.ymc.pop{animation:ymcPop .45s cubic-bezier(.2,.9,.3,1.5)}
-@keyframes ymcPop{from{transform:scale(.7)}}
-.ygs.all .ymc{box-shadow:0 0 0 4px #0B6B45,0 8px 24px rgba(11,107,69,.25)}
-@media screen and (max-width:700px){ .yh3 .ygplus{width:38px;height:38px;font-size:26px;line-height:38px} }
-
 </style>
 </head>
 <body>
@@ -753,6 +525,7 @@ button{touch-action:manipulation}
   </div>
 </div>
 
+<script src="wordhelp.js?v=1119110000"></script>
 <script>
 "use strict";
 const P="var(--P)",B="var(--B)",G="var(--G)",R="var(--R)";
@@ -880,106 +653,10 @@ function shapeTable(ids){
 const T={"p1": [["اَتْ", "اِتْ", "اُتْ", "اَثْ", "اِثْ", "اُثْ"], ["اَحْ", "اِحْ", "اُحْ", "اَخْ", "اِخْ", "اُخْ"], ["اَذْ", "اِذْ", "اُذْ", "اَرْ", "اِرْ", "اُرْ"]], "p2": [["اَزْ", "اِزْ", "اُزْ", "اَسْ", "اِسْ", "اُسْ"], ["اَشْ", "اِشْ", "اُشْ", "اَصْ", "اِصْ", "اُصْ"], ["اَضْ", "اِضْ", "اُضْ", "اَظْ", "اِظْ", "اُظْ"], ["اَعْ", "اِعْ", "اُعْ", "اَغْ", "اِغْ", "اُغْ"], ["اَفْ", "اِفْ", "اُفْ", "اَكْ", "اِكْ", "اُكْ"], ["اَلْ", "اِلْ", "اُلْ", "اَمْ", "اِمْ", "اُمْ"], ["اَنْ", "اِنْ", "اُنْ", "اَوْ", "اُوْ"], ["اَهْ", "اِهْ", "اُهْ", "اَءْ", "اِءْ", "اُءْ"], ["اَیْ", "اِیْ"]], "p3": [["اَقْ", "اِقْ", "اُقْ", "اَطْ", "اِطْ", "اُطْ"], ["اَبْ", "اِبْ", "اُبْ", "اَجْ", "اِجْ", "اُجْ"], ["اَدْ", "اِدْ", "اُدْ"]], "p4": [["دَعْ", "كَمْ", "قَدْ", "بَلْ", "زِدْ", "مِنْ"], ["عِدْ", "اِذْ", "قُلْ", "ذُقْ", "تُبْ", "كُلْ"], ["اَلْقَتْ", "اَتْمِمْ", "اَرْسَلَ", "اَثَرْنَ", "نَعْبُدُ", "اَمْسِكْ"], ["اِرْحَمْ", "اِذْهَبْ", "اِقْرَأْ", "طِبْتُمْ", "اُرْكُضْ", "اُعْبُدْ"], ["حُشِرَتْ", "كُشِطَتْ", "اُقْتُلْ", "یُؤْمِنُ"]], "p5": [["مًا/مًی", "مٍ", "مٌ", "بًا", "بٍ", "بٌ"], ["وًا", "وٍ", "وٌ", "فًا", "فٍ", "فٌ"], ["ظًا", "ظٍ", "ظٌ", "ذًی", "ذٍ", "ذٌ"], ["ثًا", "ثٍ", "ثٌ", "صًا", "صٍ", "صٌ"], ["سًا", "سٍ", "سٌ", "زًا", "زٍ", "زٌ"], ["طًا", "طٍ", "طٌ", "دًی", "دٍ", "دٌ"], ["ةً", "تٍ", "تٌ", "رًا", "رٍ", "رٌ"], ["نًا", "نٍ", "نٌ", "لًا", "لٍ", "لٌ"], ["ضًا", "ضٍ", "ضٌ", "یًا", "یٍ", "یٌ"], ["شًا", "شٍ", "شٌ", "جًا", "جٍ", "جٌ"], ["كًا", "كٍ", "كٌ", "قًا", "قٍ", "قٌ"], ["خًا", "خٍ", "خٌ", "غًا", "غٍ", "غٌ"], ["حًا", "حٍ", "حٌ", "عًا", "عٍ", "عٌ"], ["هًا", "هٍ", "هٌ", "ءً", "ءٍ", "ءٌ"]], "p6": [["تًا", "طًا", "ثًا"], ["صًا", "سًا", "حٍ", "هٍ", "ذٍ", "زٍ"], ["ضٍ", "ظٍ", "عٌ", "ءٌ", "قٌ", "كٌ"]], "p7": [["اَبَدًا", "رَغَدًا", "كِسَفًا", "عِنَبًا", "طُوًی", "صُحُفًا"], ["كَبَدٍ", "طَبَقٍ", "بِدَمٍ", "فِئَةٍ", "فُرُشٍ", "نُسُكٍ"], ["اَحَدٌ", "قَسَمٌ", "دِیَةٌ", "عِنَبٌ", "سُرُرٌ", "رُسُلٌ"]], "p8": [["بٰ", "بٖ", "بٗ", "تٰ", "تٖ", "تٗ"], ["ثٰ", "ثٖ", "ثٗ", "جٰ", "جٖ", "جٗ"], ["حٰ", "حٖ", "حٗ", "خٰ", "خٖ", "خٗ"], ["دٰ", "دٖ", "دٗ", "ذٰ", "ذٖ", "ذٗ"], ["رٰ", "رٖ", "رٗ", "زٰ", "زٖ", "زٗ"], ["سٰ", "سٖ", "سٗ", "شٰ", "شٖ", "شٗ"], ["صٰ", "صٖ", "صٗ", "ضٰ", "ضٖ", "ضٗ"], ["طٰ", "طٖ", "طٗ", "ظٰ", "ظٖ", "ظٗ"], ["عٰ", "عٖ", "عٗ", "غٰ", "غٖ", "غٗ"], ["فٰ", "فٖ", "فٗ", "قٰ", "قٖ", "قٗ"], ["كٰ", "كٖ", "كٗ", "لٰ", "لٖ", "لٗ"], ["مٰ", "مٖ", "مٗ", "نٰ", "نٖ", "نٗ"]], "p9": [["وٰ", "وٖ", "وٗ", "هٰ", "هٖ", "هٗ"], ["ءٰ", "ءٖ", "ءٗ", "اٰ", "اٖ", "اٗ"], ["یٰ", "یٖ", "یٗ"]], "p9r": [["تٰ", "طٰ", "ثٰ"], ["سٰ", "صٰ", "حٖ", "هٖ", "ذٖ", "زٖ"], ["ضٖ", "ظٖ", "عٗ", "ءٗ", "قٗ", "كٗ"]], "p10": [["اٰمَنَ", "اَوٰی", "یَدٰهُ", "مَاٰرِبُ", "یَحْیٰی"], ["اٖلٰفِ", "بِهٖ", "اِبْرٰهٖمَ", "بِیَدِهٖ", "كُتُبِهٖ"], ["وٗرِیَ", "مَعَهٗ", "نِصْفَهٗ", "اَقْبَرَهٗ", "وَجْهَهٗ"], ["خَطٰیٰكُمْ", "رِسٰلٰتِ", "مَسٰجِدَ", "قُرْاٰنًا", "هَمَزٰتِ"], ["بَعْدِهٖ", "بِنَصْرِهٖ", "بِرَحْمَتِهٖ", "اٖلٰفِهِمْ", "ظُلْمِهٖ"], ["یَبْسُطُهٗ", "قَتَلَهٗ", "قَبْضَتُهٗ", "اَطْعَمَهٗ", "یَسْتَوٗنَ"], ["طَغٰی", "زَكٰوةً", "رُسُلِهٖ", "صَدْرَهٗ", "بِعَبْدِهٖ"]], "p11": [["بَا", "بِیْ", "بُوْ", "تَا", "تِیْ", "تُوْ"], ["ثَا", "ثِیْ", "ثُوْ", "جَا", "جِیْ", "جُوْ"], ["حَا", "حِیْ", "حُوْ", "خَا", "خِیْ", "خُوْ"], ["دَا", "دِیْ", "دُوْ", "ذَا", "ذِیْ", "ذُوْ"], ["رَا", "رِیْ", "رُوْ", "زَا", "زِیْ", "زُوْ"], ["سَا", "سِیْ", "سُوْ", "شَا", "شِیْ", "شُوْ"], ["صَا", "صِیْ", "صُوْ", "ضَا", "ضِیْ", "ضُوْ"], ["طَا", "طِیْ", "طُوْ", "ظَا", "ظِیْ", "ظُوْ"], ["عَا", "عِیْ", "عُوْ", "غَا", "غِیْ", "غُوْ"]], "p12": [["فَا", "فِیْ", "فُوْ", "قَا", "قِیْ", "قُوْ"], ["كَا", "كِیْ", "كُوْ", "لَا", "لِیْ", "لُوْ"], ["مَا", "مِیْ", "مُوْ", "نَا", "نِیْ", "نُوْ"], ["وَا", "وِیْ", "وُوْ", "هَا", "هِیْ", "هُوْ"], ["ءٰ", "ءِیْ", "ءُوْ", "اٰ", "اِیْ", "اُوْ"], ["یَا", "یِیْ", "یُوْ"]], "p12r": [["سَ", "سٰ", "سَا"], ["سِ", "سٖ", "سِیْ", "سُ", "سٗ", "سُوْ"], ["صَ", "صٰ", "صَا", "صِ", "صٖ", "صِیْ"], ["صُ", "صٗ", "صُوْ", "زَ", "زٰ", "زَا"], ["زِ", "زٖ", "زِیْ"]], "p13": [["بَنٰهَا", "طَحٰهَا", "ذَرُوْنَا", "وَضَعْنَا", "رَفَعْنَا"], ["اَخِیْ", "رُوْحِیْ", "دِیْنِیْ", "تَجْرِیْ", "اَبِیْ"], ["یَدْعُوْا", "یَتْلُوْا", "قَالُوْا", "خَسِرُوْا", "اُعْبُدُوْا"], ["خَافَ", "فَوَاكِهَ", "ضَاحِكًا", "طَالَ", "عَادٌ"]], "p14": [["تَسْنِیْمٌ", "نَذِیْرٌ", "نُوْحِیْهَا", "غِیْضَ", "قِیْلَ"], ["اَعُوْذُ", "جُوْعٍ", "تَفُوْرُ", "مَسْكُوْبٍ", "یَمْنَعُوْنَ"], ["غَاوٗنَ", "مَحْفُوْظٍ", "یَقُوْلُوْنَ", "مُفْسِدِیْنَ", "مَخْتُوْمٍ"], ["اِفْعَلُوْا", "خَلَقْنَا", "نَفْسِیْ", "اَصَابَ", "عَلِیْمٌ"], ["رَسُوْلٍ", "مَاكِثِیْنَ"]], "p15": [["بَوْ", "بَیْ", "تَوْ", "تَیْ", "ثَوْ", "ثَیْ"], ["جَوْ", "جَیْ", "حَوْ", "حَیْ", "خَوْ", "خَیْ"], ["دَوْ", "دَیْ", "ذَوْ", "ذَیْ", "رَوْ", "رَیْ"], ["زَوْ", "زَیْ", "سَوْ", "سَیْ", "شَوْ", "شَیْ"], ["صَوْ", "صَیْ", "ضَوْ", "ضَیْ", "طَوْ", "طَیْ"], ["ظَوْ", "ظَیْ", "عَوْ", "عَیْ", "غَوْ", "غَیْ"], ["فَوْ", "فَیْ", "قَوْ", "قَیْ", "كَوْ", "كَیْ"], ["لَوْ", "لَیْ", "مَوْ", "مَیْ", "نَوْ", "نَیْ"], ["وَوْ", "وَیْ", "هَوْ", "هَیْ", "ءَوْ", "ءَیْ"], ["اَوْ", "اَیْ", "یَوْ", "یَیْ"]], "p16": [["تَوْ", "تُوْ", "تَیْ", "تِیْ", "طَوْ", "طُوْ"], ["طَیْ", "طِیْ", "ثَوْ", "ثُوْ", "ثَیْ", "ثِیْ"], ["سَوْ", "سُوْ", "سَیْ", "سِیْ", "صَوْ", "صُوْ"], ["صَیْ", "صِیْ", "حَوْ", "حُوْ", "حَیْ", "حِیْ"], ["هَوْ", "هُوْ", "هَیْ", "هِیْ", "ذَوْ", "ذُوْ"], ["ذَیْ", "ذِیْ", "زَوْ", "زُوْ", "زَیْ", "زِیْ"], ["ظَوْ", "ظُوْ", "ظَیْ", "ظِیْ", "ضَوْ", "ضُوْ"], ["ضَیْ", "ضِیْ", "عَوْ", "عُوْ", "عَیْ", "عِیْ"], ["ءَوْ", "ءُوْ", "ءَیْ", "ءِیْ", "قَوْ", "قُوْ"], ["قَیْ", "قِیْ", "كَوْ", "كُوْ", "كَیْ", "كِیْ"]], "p17": [["طَغَوْا", "لِیُرَوْا", "تَوَاصَوْا", "یَدَیْ", "لَدَیْ", "وَهَدَیْ"], ["خَوْفٍ", "یَنْئَوْنَ", "یَرَوْنَ", "قَوْلٌ", "فَوْقَ", "سَوْفَ"], ["بِدَیْنٍ", "قُرَیْشٍ", "اَرَءَیْتَ", "عَیْنَیْنِ", "وَیْلٌ", "لِشَیْءٍ"], ["صَوْمًا", "مَوْءٗدَةُ", "یُسْقَوْنَ", "اَوْهَنَ", "مَوْقُوْفُوْنَ", "اَعْطَیْنَا"], ["هَیْهَاتَ", "عَصَایَ", "رُوَیْدًا", "عَلَیْهِمْ", "لَیْلَةُ الْقَدْرِ"]], "p18": [["اَثَّ", "اِثَّ", "اُثَّ", "اَذَّ", "اِذَّ", "اُذَّ"], ["اَظَّ", "اِظَّ", "اُظَّ", "اَزَّ", "اِزَّ", "اُزَّ"], ["اَسَّ", "اِسَّ", "اُسَّ", "اَصَّ", "اِصَّ", "اُصَّ"], ["اَقَّ", "اِقَّ", "اُقَّ", "اَطَّ", "اِطَّ", "اُطَّ"], ["اَبَّ", "اِبَّ", "اُبَّ", "اَجَّ", "اِجَّ", "اُجَّ"], ["اَدَّ", "اِدَّ", "اُدَّ", "اَفَّ", "اِفَّ", "اُفَّ"]], "p19": [["وَتَبَّ", "صَبَّ", "لَدَیَّ", "قَدَّرَ", "نَعَّمَ", "كَرَّةٌ"], ["عَدُوٌّ", "تَوَلّٰی", "لَشَتّٰی", "مُدَّتْ", "حُقَّتْ", "تَبَّتْ"], ["مُسْتَقَرٌّ", "دُرِّیٌّ", "یَذَّكَّرُ", "یَشَّقَّقُ", "عِلِّیُّوْنَ", "عِلِّیِّیْنَ"], ["سَامِرِیٌّ", "مِنَ الْحَیِّ", "فَطَلٌّ", "غَسَّاقًا", "اَشَقُّ", "عَرَبِیٌّ"]], "b1a": [["جَآءَ", "شَآءَ", "مَآءً", "نِسَآءً", "سَوَآءٌ", "اُولٰٓئِكَ"], ["دَآبَّةٍ", "حَآجَّ", "وَلَا الضَّآلِّیْنَ"]], "b1b": [["اِنَّ", "اَنَّ", "ثُمَّ", "لَمَّا", "عَمَّ", "اِنَّا"], ["مِمَّا", "جَهَنَّمَ", "اَلنَّاسِ", "اَلْجَنَّةَ", "مُحَمَّدٌ", "اُمَّةً"]], "b2a": [["اَلْحَمْدُ", "اَلْقَمَرُ", "اَلْكِتٰبُ", "اَلْبَلَدِ", "اَلْفَلَقِ", "اَلْاَرْضِ"]], "b2b": [["اَلشَّمْسُ", "اَلنَّاسِ", "اَلرَّحْمٰنِ", "اَلصَّمَدُ", "اَلدِّیْنِ", "اَلتِّیْنِ"]], "b2c": [["وَالْقَمَرِ", "وَالشَّمْسِ", "بِالْحَقِّ", "فِی الْاَرْضِ", "مِنَ النَّاسِ", "هُوَ الْاَبْتَرُ"]], "b2d": [["اَللّٰهُ", "هُوَ اللّٰهُ", "رَسُوْلُ اللّٰهِ", "بِسْمِ اللّٰهِ", "لِلّٰهِ", "بِاللّٰهِ"]]};
 const pages=[];
 
-/* ---------- reading engine: any vowelled syllable or word → simple Latin ("ab", "bun", "baa", "ab-ba") ---------- */
-const P2=(()=>{
-  const F="َ",K="ِ",D="ُ",S="ْ",FF="ً",KK="ٍ",DD="ٌ",SH="ّ",SF="ٰ",SK="ٖ",SD="ٗ",MD="ٓ";
-  const QAL=new Set(["qaf","tta","ba","jeem","dal"]);
-  const vowelOf=m=>m.includes(SF)?"aa":m.includes(SK)?"ee":m.includes(SD)?"oo":m.includes(FF)?"an":m.includes(KK)?"in":m.includes(DD)?"un":m.includes(F)?"a":m.includes(K)?"i":m.includes(D)?"u":"";
-  const SEP=/[\s\/]+/;
-  function pieces(w){ const out=[]; w.split(SEP).filter(Boolean).forEach(word=>{ analyze(word).forEach((p,i)=>{ p.ws=i===0; out.push(p); }); }); return out; }
-  const isArticle=(ps,i)=>{ const p=ps[i], n=ps[i+1]; return p&&p.id==="alif"&&p.m===""&&n&&n.id==="lam"&&(n.m===""||n.m===S)&&ps[i+2]&&!ps[i+2].ws; };
-  function read(w){
-    const ps=pieces(w), parts=ps.map(()=>({t:"",role:""})), sy=[], SW=[]; let wasl=false, wn=-1; const remap={};
-    ps.forEach(p=>{ if(p.ws) wn++; p.wi=wn; });
-    const ew=i=>remap[ps[i].wi]!==undefined?remap[ps[i].wi]:ps[i].wi;
-    const cons=(p,i)=>{ if(p.ch==="ة") return "t"; if(p.id==="alif"||p.id==="hamza") return p.ws?"":"'"; return SND[p.id]; };
-    const shorten=t=>t.replace(/(aa|ee|oo)~?$/,m=>({a:"a",e:"i",o:"u"})[m[0]]);
-    const close=(c,i)=>{ if(!sy.length){ sy.push(c); SW.push(ew(i)); parts[i].cl=0; return; } parts[i].cl=sy.length-1; let t=sy[sy.length-1]; if(wasl){ t=shorten(t); wasl=false; } sy[sy.length-1]=t+c;
-      if(SW[SW.length-1]!==ew(i)) remap[ps[i].wi]=SW[SW.length-1]; };
-    const push=(t,i)=>{ sy.push(t); SW.push(ew(i)); parts[i].sy=sy.length-1; };
-    for(let i=0;i<ps.length;i++){
-      const p=ps[i], m=p.m; if(parts[i].role) continue;
-      if(isArticle(ps,i)){ if(i===0){ parts[i].role="vowel"; parts[i].t="a"; push("a",i); continue; } parts[i].role="silent"; wasl=true; continue; }
-      if(m===""||m===MD&&p.id==="alif"){ parts[i].role="silent"; continue; }
-      const C=cons(p,i), sh=m.includes(SH); let V=vowelOf(m);
-      if(sh){ /* a Noon with Sukun at the end of the word before is skipped (یَكُنْ لَّهٗ) */
-        if(p.ws&&i>0&&ps[i-1].id==="noon"&&ps[i-1].m===S&&sy.length){ sy[sy.length-1]=sy[sy.length-1].replace(/n$/,""); parts[i-1].role="silent"; parts[i-1].t=""; }
-        close(C,i); parts[i].role="shadda"; if(!V){ sy[sy.length-1]+=C; parts[i].t=C+C; continue; } }
-      else if(!V){ close(C,i); parts[i].t=C; parts[i].role="rest"; continue; }
-      if(!sh) parts[i].role=/an|in|un/.test(V)&&V.length===2&&!/aa|ee|oo/.test(V)?"tanween":/aa|ee|oo/.test(V)?"standing":"vowel";
-      const n=ps[i+1], nn=n&&!n.ws?n:null;
-      if(nn){
-        const nm=nn.m, n2=ps[i+2], n2same=n2&&!n2.ws;
-        if(V==="a"&&nn.id==="alif"&&(nm===""||nm===MD||nn.ch==="آ")&&!isArticle(ps,i+1)){
-          if(nm===""&&nn.ch!=="آ"&&n2same&&(n2.m.includes(SH)||n2.m.includes(S)&&ps[i+3]&&!ps[i+3].ws)) parts[i+1].role="silent";   /* joining Alif: وَانْحَرْ */
-          else { V="aa"+(nm===MD||nn.ch==="آ"?"~":""); parts[i+1].role="madd"; } }
-        else if(V==="i"&&nn.id==="ya"&&(nm===S||nm===""||nm===MD)){ V="ee"+(nm===MD?"~":""); parts[i+1].role="madd"; }
-        else if(V==="u"&&nn.id==="waw"&&(nm===S||nm===MD)){ V="oo"+(nm===MD?"~":""); parts[i+1].role="madd";
-          if(n2same&&n2.id==="alif"&&n2.m===""&&(!ps[i+3]||ps[i+3].ws)) parts[i+2].role="silent"; }
-        else if(V==="u"&&nn.id==="waw"&&nm===""){ parts[i+1].role="silent"; }   /* written, not read: اُولٰٓئِكَ */
-        else if(V==="a"&&(nn.id==="waw"||nn.id==="ya")&&nm===S){ V=nn.id==="waw"?"aw":"ay"; parts[i+1].role="leen"; }
-        else if((V==="an"||/^(aa|ee|oo)$/.test(V)&&parts[i].role==="standing")&&nm===""&&(nn.id==="alif"||nn.id==="ya"||nn.id==="waw")&&!isArticle(ps,i+1)){ parts[i+1].role="silent"; }
-      }
-      if(m.includes(MD)&&!/~/.test(V)) V+="~";
-      wasl=false;
-      push(C+V,i); parts[i].t=(sh?C:"")+C+V;
-    }
-    const tags=[];
-    if(ps.some((p,i)=>QAL.has(p.id)&&p.ch!=="ة"&&(parts[i].role==="rest"||parts[i].role==="shadda"&&!vowelOf(p.m)))) tags.push("bounce");
-    if(ps.some(p=>(p.id==="noon"||p.id==="meem")&&p.m.includes(SH))) tags.push("nose");
-    const text=sy.map((t,k)=>(k===0?"":SW[k]===SW[k-1]?"-":" ")+t).join("").replace(/^[-\s]+|[-\s]+$/g,"");
-    return {text, parts, ps, tags, syl:sy, sw:SW};
-  }
-  /* sign families, used to find "the same letter with another sign" */
-  const FAM={short:["Xَ","Xِ","Xُ"],sukun:["اَXْ","اِXْ","اُXْ"],tanween:["Xًا","Xٍ","Xٌ"],standing:["Xٰ","Xٖ","Xٗ"],madd:["Xَا","Xِیْ","Xُوْ"],leen:["Xَوْ","Xَیْ"],shadda:["اَXَّ","اِXَّ","اُXَّ"]};
-  const EXTRA={"Xًی":"tanween","Xً":"tanween"};
-  const nz=t=>t.replace(/([\u064B-\u0650\u0670])\u0651/g,"\u0651$1");
-  for(const f in FAM) FAM[f]=FAM[f].map(nz);
-  const LESSONFAM={1:["sukun","short"],2:["tanween","short"],3:["standing","short","tanween","sukun"],4:["madd","standing","short","tanween"],5:["leen","madd","sukun"],6:["shadda","sukun","short","tanween"]};
-  const TANSEAT={"ء":"ءً","ت":"ةً","ذ":"ذًی","د":"دًی","م":"مًا"};
-  function core(w,lesson){
-    w=nz(w); const prefer=LESSONFAM[lesson]||[]; const chars=[...new Set([...w].filter(c=>CH[c]))]; let best=null;
-    for(const c of chars){ const pat=w.replace(c,"X"); let fam=null;
-      for(const f in FAM) if(FAM[f].includes(pat)) fam=f; if(!fam&&EXTRA[pat]) fam=EXTRA[pat];
-      if(fam){ const score=prefer.includes(fam)?prefer.indexOf(fam):9; if(!best||score<best.score) best={c,pat,fam,score}; } }
-    return best;
-  }
-  function variants(w,lesson,n){
-    const co=core(w,lesson); if(!co||co.c==="ا") return [];
-    const mine=read(w).text, fams=[co.fam,...(LESSONFAM[lesson]||[]).filter(f=>f!==co.fam)], out=[], seen=new Set([mine]);
-    for(const f of fams) for(const pat of FAM[f]){ const v=pat==="Xًا"&&TANSEAT[co.c]?TANSEAT[co.c]:pat.replace("X",co.c); if(v===w) continue; const r=read(v).text; if(seen.has(r)) continue; seen.add(r); out.push(v); }
-    return out.slice(0,n||8);
-  }
-  return {read,pieces,core,variants,FAM,vowelOf,marks:{F,K,D,S,FF,KK,DD,SH,SF,SK,SD,MD}};
-})();
-window.P2=P2;
-window.READ2=w=>P2.read(w).text;
 
 /* ---------- page helpers ---------- */
 const SIGNCOL={1:"#D64545",2:"#1C6FD1",3:"#7048E8",4:"#0E8A43",5:"#C2410C",6:"#A16207",B:"#0B6B45"};
 const stripMarks=t=>t.replace(/[ً-ٰٟ]/g,"");
-const COL={fatha:"#E03131",kasra:"#1971C2",damma:"#2F9E44",sukun:"#7048E8",shadda:"#E8590C",madd:"#0C8599",ink:"#3D4A44"};
-const COLN={fatha:"Fatha",kasra:"Kasra",damma:"Damma",sukun:"Sukun",shadda:"Shadda",madd:"Madd sign"};
-const MARKGRP={"\u064E":"fatha","\u064B":"fatha","\u0670":"fatha","\u0650":"kasra","\u064D":"kasra","\u0656":"kasra","\u064F":"damma","\u064C":"damma","\u0657":"damma","\u0652":"sukun","\u0653":"madd","\u08F1":"damma"};
-const isMk=c=>/[\u064B-\u065F\u0670\u08F0-\u08F2]/.test(c);
-const disp=t=>t.replace(/\u064C/g,"\u08F1");
-const JOINSVG=`<svg class="yj" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M94 5 C80 30 22 30 7 7"/><path class="yjh" d="M7 7 L19 9 M7 7 L9 19"/></svg>`;
-/* draw Arabic with every sign in its own colour: one layer per colour, the letters in ink on top */
-function paint(w,o){ o=o||{}; const segs=(typeof w==="string"?[{t:w}]:w).map(g=>({t:disp(g.t.replace(/آ/g,"ا\u0653")),grey:g.grey})), all=segs.map(g=>g.t).join(""), ch=[...all];
-  /* the name of Allah has its own joined shape: it is written in one piece, plain, as in the Mushaf */
-  if(/لله/.test(all.replace(/[\u064B-\u065F\u0670\u08F0-\u08F2\u200D]/g,""))) return `<span class="yp yplain${o.cls?" "+o.cls:""}"><span class="yg base">${all}</span></span>`;
-  /* each letter's signs get ONE colour (its vowel's colour first), so stacked signs keep their exact place */
-  const grpOf=[], cg=m=>{ for(const c of m){ const g=MARKGRP[c]; if(g&&g!=="sukun"&&g!=="madd") return g; } return m.includes("\u0652")?"sukun":m.includes("\u0653")?"madd":m.includes("\u0651")?"shadda":null; };
-  for(let i=0;i<ch.length;){ if(isMk(ch[i])){ let j=i; while(j<ch.length&&isMk(ch[j])) j++; const g=cg(ch.slice(i,j).join("")); for(let k=i;k<j;k++) grpOf[k]=g; i=j; } else { grpOf[i]=null; i++; } }
-  const keepIdx=f=>ch.filter((c,i)=>!isMk(c)||f(i)).join("");
-  const grps=["fatha","kasra","damma","sukun","madd","shadda"].filter(g=>grpOf.includes(g));
-  const L=grps.map(g=>`<span class="yg" style="color:${COL[g]}">${keepIdx(i=>grpOf[i]===g)}</span>`);
-  const keep=(t,f)=>[...t].filter(c=>!isMk(c)||f(c)).join("");
-  const base=segs.length>1?segs.map(g=>`<span${g.grey?' class="ysk"':""}>${keep(g.t,()=>false)}</span>`).join(""):keep(all,()=>false);
-  return `<span class="yp${o.cls?" "+o.cls:""}">${L.join("")}<span class="yg base">${base}</span>${o.join?JOINSVG:""}</span>`; }
-const MSIGNS=[["\u064E","Fatha","fatha"],["\u064B","Fathatain (2 Fathas)","fatha"],["\u0670","Standing Fatha","fatha"],["\u0650","Kasra","kasra"],["\u064D","Kasratain (2 Kasras)","kasra"],["\u0656","Standing Kasra","kasra"],
-  ["\u064F","Damma","damma"],["\u064C","Dammatain (2 Dammas)","damma"],["\u0657","Standing Damma","damma"],["\u0652","Sukun","sukun"],["\u0651","Shadda","ink"],["\u0653","Madd sign","madd"]];
-const signsIn=w=>{ const t=w.replace(/آ/g,"ا\u0653"); return MSIGNS.filter(([c])=>t.includes(c)); };
 /* one tappable cell: the signs are drawn in the lesson's colour, the letters in ink */
 function yc(w,L_,o){ o=o||{}; const show=o.show||w, small=o.small?" sm":"";
   return `<div class="cell yc${small}" data-x="y:${w}">${paint(show)}</div>`; }
@@ -1282,183 +959,6 @@ pages.push(page2(21,"S",`
 document.getElementById("book").innerHTML=pages.join("");
 window.__ready=true;
 
-/* =====================================================================
-   HELP BOXES for Part 2 cells (y: one cell, z: a stopping pair)
-   ===================================================================== */
-/* each help line: [sample, one short line, examples [[Arabic, reading]]] */
-const HELP={
-  short:["بَ","Quick sounds. Do not stretch them.",[["بَ","ba"],["بِ","bi"],["بُ","bu"]]],
-  sukun:["بْ","Sukun: the letter rests. Join it to the letter before.",[["اَبْ","ab"],["اِبْ","ib"],["اُبْ","ub"]]],
-  bounce:["قْ","ق ط ب ج د bounce a little when they rest.",[["اَقْ","aq"],["اَدْ","ad"]]],
-  raa:["رْ","Full after Fatha or Damma. Light after Kasra.",[["اَرْ","ar"],["اِرْ","ir"]]],
-  tanween:["بٌ","Two signs: add “n”.",[["بًا","ban"],["بٍ","bin"],["بٌ","bun"]]],
-  roundta:["ةٌ","Round Ta is a “t”. When we stop, it is a soft “h”.",[["ةٌ","tun"],["ةْ","h"]]],
-  standing:["بٰ","A standing sign makes a long sound.",[["بٰ","baa"],["بٖ","bee"],["بٗ","boo"]]],
-  madd:["بَا","Alif, Yaa and Waaw stretch the sound.",[["بَا","baa"],["بِیْ","bee"],["بُوْ","boo"]]],
-  leen:["بَوْ","Fatha, then Waaw or Yaa resting: soft and quick.",[["بَوْ","baw"],["بَیْ","bay"]]],
-  leenmadd:["بَوْ","Fatha before it: soft. Damma or Kasra before it: stretch.",[["بَوْ","baw"],["بُوْ","boo"],["بَیْ","bay"],["بِیْ","bee"]]],
-  shadda:["بّ","Shadda: say the letter twice. First it rests, then it moves.",[["اَبَّ","ab-ba"]]],
-  maddsign:["آ","Stretch it extra long. Follow your teacher.",[["جَآءَ","jaa~-'a"]]],
-  nose:["نّ","Noon or Meem with Shadda: hum through the nose.",[["اِنَّ","in-na"],["ثُمَّ","thum-ma"]]],
-  alaam:["اَلْ","Laam with Sukun: read it. Laam with no sign: skip it.",[["اَلْقَمَرُ","al-qa-ma-ru"],["اَلشَّمْسُ","ash-sham-su"]]],
-  allah:["اللّٰه","After Fatha or Damma: full. After Kasra: light.",[["هُوَ اللّٰهُ","hu-wal-laa-hu"],["بِسْمِ اللّٰهِ","bis-mil-laa-hi"]]],
-  hamza:["ءْ","A tiny catch in the throat.",[["اِقْرَأْ","iq-ra'"]]],
-  silent:["","A letter with no sign is not read. It is shown in grey.",[]]
-};
-const KCOL={short:COL.fatha,sukun:COL.sukun,bounce:COL.sukun,raa:COL.sukun,hamza:COL.sukun,tanween:COL.kasra,roundta:COL.kasra,standing:COL.fatha,madd:COL.damma,leen:COL.shadda,leenmadd:COL.shadda,shadda:COL.shadda,maddsign:COL.madd,nose:COL.madd,alaam:"#0B6B45",allah:"#0B6B45",silent:"#868E96"};
-const HELPT={short:"Quick sounds",sukun:"Sukun",bounce:"The bounce (Qalqala)",raa:"Raa with Sukun",tanween:"Tanween",roundta:"Round Ta",standing:"Standing sounds",madd:"Madd letters",leen:"Leen letters",leenmadd:"Leen or Madd?",shadda:"Shadda",maddsign:"The Madd sign",nose:"Noon and Meem with Shadda",alaam:"Alif-Laam",allah:"The name of Allah",hamza:"Hamza with Sukun",silent:"Silent letters",stop:"Stopping",hold:"Hold"};
-function helpKeys(w,R,lesson,title){
-  const ps=R.ps, roles=R.parts.map(p=>p.role), M=P2.marks, k=[];
-  const has=re=>ps.some(p=>re.test(p.m));
-  if(lesson===1&&roles.includes("rest")) k.push("sukun");
-  if(ps.some(p=>p.m.includes(M.MD)||p.ch==="آ")) k.push("maddsign");
-  if(R.tags.includes("nose")) k.push("nose");
-  if(/اللّٰه/.test(w)) k.push("allah"); else if(ps.some((p,i)=>p.id==="alif"&&(p.ws||roles[i]==="silent")&&ps[i+1]&&ps[i+1].id==="lam"&&!ps[i+1].ws&&(ps[i+1].m===""||ps[i+1].m===M.S))) k.push("alaam");
-  const byLesson={1:"sukun",2:"tanween",3:"standing",4:"madd",5:roles.includes("madd")&&roles.includes("leen")?"leenmadd":"leen",6:"shadda"};
-  const main=title==="Leen or Madd?"?"leenmadd":byLesson[lesson];
-  const present={shadda:has(/ّ/),leen:roles.includes("leen"),madd:roles.includes("madd"),standing:has(/[ٰٖٗ]/),tanween:has(/[ً-ٍ]/),sukun:roles.includes("rest"),leenmadd:roles.includes("leen")||roles.includes("madd")};
-  if(main&&present[main]) k.push(main);
-  ["shadda","leen","madd","standing","tanween","sukun"].forEach(x=>{ if(present[x]&&!k.includes(x)&&!(x==="leen"&&k.includes("leenmadd"))&&!(x==="madd"&&k.includes("leenmadd"))) k.push(x); });
-  if(R.tags.includes("bounce")) k.push("bounce");
-  if(ps.some((p,i)=>p.id==="ra"&&roles[i]==="rest")&&lesson===1) k.push("raa");
-  if(ps.some(p=>p.ch==="ة")) k.push("roundta");
-  if(ps.some((p,i)=>p.id==="hamza"&&roles[i]==="rest")) k.push("hamza");
-  const silentOwn=ps.some((p,i)=>roles[i]==="silent"&&!(i>0&&/[\u064B-\u064D\u0670\u0656\u0657]/.test(ps[i-1].m))&&!(i>1&&roles[i-1]==="madd"&&ps[i-1].id==="waw"&&false));
-  if(silentOwn&&!k.includes("alaam")&&!k.includes("allah")) k.push("silent");
-  if(!k.length&&ps.length===1&&/[\u064E-\u0650]/.test(ps[0].m)) k.push("short");
-  return [...new Set(k)].slice(0,3);
-}
-const TAGN={bounce:"bounce",nose:"nose sound",hold:"hold"};
-/* how a word is said when we stop on it (Waqf) */
-function stopForm(w){ const M=P2.marks, R=P2.read(w), ps=R.ps, P=R.parts; let j=ps.length-1, long=false;
-  while(j>0&&["madd","leen","silent"].includes(P[j].role)&&!ps[j].ws){ if(P[j].role!=="silent") long=true; j--; }
-  const p=ps[j], m=p.m, build=(nm,ch,tail)=>ps.slice(0,j).map((q,i)=>(q.ws&&i?" ":"")+q.ch+q.m).join("")+(p.ws&&j?" ":"")+(ch||p.ch)+nm+(tail!==undefined?tail:ps.slice(j+1).map(q=>q.ch+q.m).join(""));
-  const hold=j>0&&["madd","leen"].includes(P[j-1].role);
-  if(long||m.includes(M.SF)) return {s:w,k:"long"};
-  if(p.ch==="ة") return {s:build(M.S,"ه",""),k:"ta"};
-  if(m.includes(M.FF)){ const seat=ps[j+1]; if(seat&&(seat.id==="ya")) return {s:build(m.replace(M.FF,M.SF)),k:"aa"};
-    return {s:seat?build(m.replace(M.FF,M.F)):build(m.replace(M.FF,M.F),null,"ا"),k:"aa"}; }
-  const v=/\u0657/.test(m)?"Standing Damma":/\u0656/.test(m)?"Standing Kasra":/[\u064F\u064C]/.test(m)?"Damma":/[\u0650\u064D\u0656]/.test(m)?"Kasra":/[\u064E]/.test(m)?"Fatha":"";
-  if(!v) return {s:w,k:"already"};
-  return {s:build((m.includes(M.SH)?M.SH:"")+M.S),k:/[\u064C\u064D]/.test(m)?"tan":"rest",v,hold}; }
-const STOPWHY={long:"It ends with a long sound, so nothing changes.",already:"The last letter already rests.",ta:"Round Ta becomes a soft “h”.",aa:"Two Fathas become a long “aa”.",
-  tan:v=>`The two ${v}s are dropped. No “n”. The last letter rests.`,rest:v=>`The last letter rests. Its ${v} is dropped.`};
-/* the word cut into the pieces we say (one group per syllable), with each letter's job */
-function groups(R){ const ps=R.ps, P=R.parts, M=P2.marks, G=R.syl.map((t,k)=>({t,k,items:[]})); let last=0;
-  ps.forEach((p,i)=>{ const pt=P[i];
-    if(pt.role==="shadda"&&pt.cl!=null&&pt.sy!=null){ G[pt.cl].items.push({p,i,m:M.S,role:"sh1"}); G[pt.sy].items.push({p,i,m:p.m.replace(M.SH,""),role:"sh2"}); last=pt.sy; return; }
-    const k=pt.sy!=null?pt.sy:pt.cl!=null?pt.cl:last; if(G[k]) G[k].items.push({p,i,m:p.m,role:pt.role==="shadda"?"sh1":pt.role}); last=k; });
-  return G.filter(g=>g.items.length); }
-const isHead=it=>["vowel","tanween","standing","sh2"].includes(it.role);
-const LNAME=p=>p.ch==="ة"?"Round Ta":p.ch==="آ"?"Alif":p.id==="alif"?"Alif":(L[p.id]||{}).en||p.ch;
-const nameOf2=it=>it.p.id==="alif"&&isHead(it)?"Hamza (Alif)":LNAME(it.p);
-function signOf(m){ const M=P2.marks, sh=m.includes(M.SH);
-  const n=m.includes(M.FF)?"Fathatain (2 Fathas)":m.includes(M.KK)?"Kasratain (2 Kasras)":m.includes(M.DD)?"Dammatain (2 Dammas)":m.includes(M.SF)?"Standing Fatha":m.includes(M.SK)?"Standing Kasra":m.includes(M.SD)?"Standing Damma":
-    m.includes(M.F)?"Fatha":m.includes(M.K)?"Kasra":m.includes(M.D)?"Damma":m.includes(M.S)?"Sukun":m.includes(M.MD)?"Madd sign":"";
-  const c=/[ًَٰ]/.test(m)?COL.fatha:/[ٍِٖ]/.test(m)?COL.kasra:/[ٌُٗ]/.test(m)?COL.damma:m.includes(M.S)?COL.sukun:sh?COL.shadda:m.includes(M.MD)?COL.madd:"#868E96";
-  return {n:sh?(n?"Shadda + "+n:"Shadda"):(n||"No sign"),c}; }
-const consOf=p=>p.ch==="ة"?"t":(p.id==="alif"||p.id==="hamza")?(p.ws?"":"'"):SND[p.id];
-function cardSound(it,R){ const p=it.p, V=P2.vowelOf(it.m.replace(P2.marks.SH,""));
-  if(isHead(it)) return consOf(p)+V;
-  return {rest:consOf(p),sh1:consOf(p),madd:"stretch",leen:it.p.id==="waw"?"w (soft)":"y (soft)",silent:"not read"}[it.role]||consOf(p); }
-const OCT='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M8.5 3h7L21 8.5v7L15.5 21h-7L3 15.5v-7z"/><path d="M8 12h8"/></svg>';
-const XIC={brk:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M8 8.5L20 17M8 15.5L20 7"/></svg>',
-  exp:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>'};
-function yHelp(w,stopped,tag){
-  const pgEl=X.list[X.i]&&X.list[X.i].closest(".page"), lesson=+(pgEl&&pgEl.dataset.lesson)||0, R0=P2.read(w), keys=helpKeys(w,R0,lesson,pgEl&&pgEl.dataset.title);
-  const SFm=stopped?Object.assign(stopForm(w),{s:stopped}):stopForm(w), canStop=SFm.s!==w||SFm.k==="long";
-  let stop=!!stopped, mode="word", step=0, steps=[], G=[], R=R0, lad=[], bBlocks=[];
-  /* the letters of joined parts, written together */
-  const blockText=gs=>{ const map=new Map(); gs.forEach(gi=>G[gi].items.forEach(it=>{ const e=map.get(it.i); if(!e) map.set(it.i,{p:it.p,roles:[it.role],m:it.m}); else { e.roles.push(it.role); if(e.roles.includes("sh1")&&e.roles.includes("sh2")) e.m=it.p.m; } }));
-    const arr=[...map.entries()].sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
-    return arr.map((e,k)=>(e.p.ws&&k?" ":"")+(k===0&&e.p.jp?ZWJ:"")+(e.p.ch==="ي"?"ی":e.p.ch)+e.m+(k===arr.length-1&&e.p.jn?ZWJ:"")).join(""); };
-  const mergeAt=(bl,gi)=>{ const bi=bl.findIndex(b=>b.includes(gi)); if(bi<1) return bl; const out=bl.slice(); out.splice(bi-1,2,bl[bi-1].concat(bl[bi])); return out; };
-  function drawGroups(bl){ const box=$("#ygs"); if(!box) return;
-    box.innerHTML=bl.map((b,k)=>{ const gap=k&&R.sw[G[b[0]].k]!==R.sw[G[bl[k-1][bl[k-1].length-1]].k];
-      const plus=k?`<button class="ygplus${gap?" sp":""}" data-k="${k}" title="Join">+</button>`:"";
-      const body=b.length===1?`<div class="ygp" data-g="${b[0]}"><div class="ycds">${G[b[0]].items.map((it,ci)=>card(it,b[0],ci)).join("")}</div><div class="ypl">${G[b[0]].t}</div></div>`
-        :`<div class="ygp ymg"><div class="ycds"><div class="ycd ymc" data-k="${k}" title="Split again"><div class="ycg">${paint(blockText(b))}</div></div></div></div>`;
-      return plus+body; }).join("");
-    box.classList.toggle("all",bl.length===1&&G.length>1); }
-  window.__yJoin=k=>{ if(mode!=="break") { if(mode==="explain"&&step<steps.length-1){ step++; show(); } return; }
-    const bl=bBlocks.slice(); bl.splice(k-1,2,bl[k-1].concat(bl[k])); bBlocks=bl; show();
-    if(window.EQSfx){ if(bl.length===1){ EQSfx.swish(); setTimeout(()=>EQSfx.yay(),250); } else { EQSfx.swish(); setTimeout(()=>EQSfx.coin(),250); } }
-    const m=$$(".ymc")[0]&&[...$$(".ygp")].map(x=>x.querySelector(".ymc")).filter(Boolean); (m||[]).forEach(x=>{ x.classList.remove("pop"); }); const just=$(`.ymc[data-k="${k-1}"]`); if(just) just.classList.add("pop"); };
-  window.__ySplit=k=>{ if(mode!=="break") return; const b=bBlocks[k]; if(!b||b.length<2) return; const bl=bBlocks.slice(); bl.splice(k,1,...b.map(x=>[x])); bBlocks=bl; if(window.EQSfx) EQSfx.flip(); show(); };
-  if(!window.__yClickOn){ window.__yClickOn=1; document.addEventListener("click",e=>{ const p=e.target.closest(".yh3 .ygplus"); if(p){ e.preventDefault(); window.__yJoin(+p.dataset.k); return; } const m=e.target.closest(".yh3 .ymc"); if(m) window.__ySplit(+m.dataset.k); }); }
-  const why=()=>(typeof STOPWHY[SFm.k]==="function"?STOPWHY[SFm.k](SFm.v):STOPWHY[SFm.k])+((tag==="hold"||SFm.hold)?" Hold the long sound a little.":"")+(P2.read(SFm.s).tags.includes("bounce")?" Let it bounce.":"");
-  const rule=k=>{ const h=HELP[k]; if(!h) return ""; const [smp,line,ex]=h;
-    return `<div class="yr" style="--c:${KCOL[k]||"#0B6B45"}">${smp?`<div class="ys">${paint(smp)}</div>`:""}<div class="yrt"><h4>${HELPT[k]}</h4><p>${line}</p>${ex.length?`<div class="yx">${ex.map(([a,b])=>`<span>${paint(a)}<b>${b}</b></span>`).join("")}</div>`:""}</div></div>`; };
-  const card=(it,gi,ci)=>{ const p=it.p, sg=signOf(it.m), g=(p.jp?ZWJ:"")+(p.ch==="ي"?"ی":p.ch)+it.m+(p.jn?ZWJ:"");
-    return `<div class="ycd${it.role==="silent"?" sil":""}" data-g="${gi}" data-c="${ci}"><div class="ycg">${paint(g)}</div><div class="ycn">${nameOf2(it)}</div>
-      <div class="ycs" style="--c:${sg.c}">${it.m.replace(/[ّ]/g,"")||it.m?`<span class="ycm">${paint("ـ"+it.m)}</span>`:""}<span>${sg.n}</span></div><b class="ycb">${cardSound(it,R)}</b></div>`; };
-  function build(){ const word=stop?SFm.s:w; R=stop?P2.read(word):R0; G=groups(R);
-    setTitle(`<bdi class="xa">${disp(w)}</bdi>${stop?` → <bdi class="xa">${disp(SFm.s)}</bdi>`:""}`);
-    lad=[]; let acc=G.length?G[0].t:""; G.forEach((g,gi)=>{ if(!gi) return; const sp=R.sw[g.k]!==R.sw[G[gi-1].k]?" ":""; const c=acc+sp+g.t; lad.push({a:acc,b:g.t,c}); acc=c; });
-    if(G.length>8) lad=[];
-    steps=[]; G.forEach((g,gi)=>{ const hi=g.items.findIndex(isHead), h=hi>=0?g.items[hi]:null, others=g.items.map((it,ci)=>({it,ci})).filter(x=>x.ci!==hi);
-      if(h) steps.push({ring:[[gi,hi]],cap:h.role==="sh2"?`This is <b>${nameOf2(h)}</b> again: the second half of the Shadda.`:`This is <b>${nameOf2(h)}</b>.`});
-      others.forEach(({it,ci})=>{ const n=`<b>${nameOf2(it)}</b>`;
-        steps.push({ring:[[gi,ci]],cap:{rest:`${n} has <b>Sukun</b>: it rests (Saakin). It joins the letter before it.`,sh1:`${n} has <b>Shadda</b>: we say it twice. First it rests here, with the letter before it.`,
-          madd:`${n} is a Madd letter: it stretches the sound.`,leen:`${n} has Sukun after a Fatha: say it softly (Leen).`,silent:`${n} has no sign: we do not read it.`}[it.role]||`${n}.`}); });
-      const snd=h?cardSound(h,R):"";
-      steps.push({sign:h?[[gi,hi]]:[],pill:gi,cap:h?`${nameOf2(h)} with <b style="color:${signOf(h.m).c}">${signOf(h.m).n}</b> says “${snd}”.${g.items.length>1?` Put it together: <b class="ycapr">${g.t}</b>`:""}`:`Say <b class="ycapr">${g.t}</b>`});
-      if(gi&&lad[gi-1]) steps.push({lad:gi,cap:`Join them: ${lad[gi-1].a} <b>+</b> ${lad[gi-1].b} = <b class="ycapr">${lad[gi-1].c}</b>`}); });
-    if(stop) steps.push({ring:[[G.length-1,G[G.length-1].items.length-1]],cap:`<span class="ycstop">${OCT}STOP</span> ${why()}`});
-    steps.push({final:1,cap:`Now read it all together: <b class="ycapr">${R.text}</b>`});
-    bBlocks=G.map((_,i)=>[i]);
-    xBody.innerHTML=`<div class="yh3 m-${mode}">
-      <div class="yh2key">${signsIn(word).map(([,n,c])=>`<span style="background:${COL[c]}">${n}</span>`).join("")}</div>
-      <div class="ycap" id="ycap"></div>
-      <div class="yhst" id="yhst"><div class="ywd">${paint(word)}${stop?`<span class="yh2sb">${OCT}STOP</span>`:""}</div>
-        <div class="ygs" id="ygs"></div>
-        <svg class="yar" id="yar"></svg></div>
-      ${lad.length?`<div class="yldr">${lad.map((l,k)=>`<div class="ylr" data-k="${k+1}"><span>${l.a}</span><i>+</i><span>${l.b}</span><i>=</i><b>${l.c}</b></div>`).join("")}</div>`:""}
-      <div class="yread"><b>${R.text}</b>${stop?`<p class="ywhy">${OCT} ${why()}</p>`:""}</div>
-      <div class="yrs">${keys.map(rule).join("")}</div></div>`;
-    show(); }
-  const $=q=>xBody.querySelector(q), $$=q=>[...xBody.querySelectorAll(q)];
-  const cardEl=(gi,ci)=>$(`.ycd[data-g="${gi}"][data-c="${ci}"]`);
-  function arrows(gis,anim){ const svg=$("#yar"), st=$("#yhst"); if(!svg||!st) return; const sr=st.getBoundingClientRect(); svg.setAttribute("viewBox",`0 0 ${sr.width} ${sr.height}`);
-    svg.innerHTML=`<defs><marker id="yah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7048E8"/></marker></defs>`+gis.map(gi=>{ const pl=$(`.ygp[data-g="${gi}"] .ypl`); if(!pl) return ""; const pr=pl.getBoundingClientRect(), x2=pr.left+pr.width/2-sr.left, y2=pr.top-sr.top-3;
-      const cs=$$(`.ycd[data-g="${gi}"]:not(.sil)`), sp=Math.min(26,pr.width/2-14); return cs.map((c,ci)=>{ const cr=c.getBoundingClientRect(), x1=cr.left+cr.width/2-sr.left, y1=cr.bottom-sr.top+2, xe=x2+Math.max(-sp,Math.min(sp,(x1-x2)*.45)), dy=y2-y1;
-        return `<path class="${anim?"an":""}" pathLength="1" d="M${x1} ${y1} C${x1} ${y1+dy*.6} ${xe} ${y2-dy*.6} ${xe} ${y2}" marker-end="url(#yah)"/>`; }).join(""); }).join(""); }
-  function show(){ const yh=$(".yh3"); if(!yh) return; yh.className="yh3 m-"+mode+(G.length===1&&!stop?" one":""); const cap=$("#ycap");
-    if(mode==="explain"){ let bl=G.map((_,i)=>[i]); for(let k=0;k<=step;k++) if(steps[k].lad) bl=mergeAt(bl,steps[k].lad); drawGroups(bl); } else drawGroups(bBlocks);
-    $$(".ring,.sgr").forEach(e=>e.classList.remove("ring","sgr")); $$(".ypl,.ylr,.ygplus").forEach(e=>e.classList.remove("on"));
-    if(mode==="word"){ cap.innerHTML=""; arrows([]); }
-    else if(mode==="break"){ cap.innerHTML=""; $$(".ypl,.ylr,.ygplus").forEach(e=>e.classList.add("on")); arrows([]); }
-    else { const sp=steps[step]; cap.innerHTML=`<span class="ycn2">${step+1} / ${steps.length}</span>`;
-      const done=new Set(); for(let k=0;k<=step;k++) if(steps[k].pill!=null) done.add(steps[k].pill);
-      done.forEach(gi=>{ const e=$(`.ygp[data-g="${gi}"] .ypl`); if(e) e.classList.add("on"); });
-      for(let k=0;k<=step;k++) if(steps[k].lad){ const e=$(`.ylr[data-k="${steps[k].lad}"]`); if(e){ e.classList.add("on"); if(k===step) e.classList.add("now"); } const pl=$$(".ygplus")[steps[k].lad-1]; if(pl) pl.classList.add("on"); }
-      $$(".ylr.now").forEach(e=>{ if(+e.dataset.k!==sp.lad) e.classList.remove("now"); });
-      (sp.ring||[]).forEach(([g,c])=>{ const e=cardEl(g,c); if(e) e.classList.add("ring"); });
-      (sp.sign||[]).forEach(([g,c])=>{ const e=cardEl(g,c), it=G[g]&&G[g].items[c]; if(e&&it){ const q=e.querySelector(".ycg"); q.style.setProperty("--rc",signOf(it.m).c); q.classList.add("ring","sgr"); } });
-      if(sp.final) $$(".ygplus").forEach(e=>e.classList.add("on"));
-      yh.classList.toggle("fin",!!sp.final);
-      arrows([]);
-      if(window.EQSfx){ if(sp.final) EQSfx.yay(); else if(sp.lad){ EQSfx.swish(); setTimeout(()=>EQSfx.ok(),300); } else if(sp.pill!=null){ EQSfx.swish(); setTimeout(()=>EQSfx.coin(),420); } else if(/STOP/.test(sp.cap)) EQSfx.stop(); else EQSfx.bloop(); } }
-    btns(); }
-  /* buttons along the bottom change with the view */
-  function btns(){ xCtl.innerHTML="";
-    if(mode==="explain"){
-      ctlBtn(XI.back+"Back",()=>{ if(step>0){ step--; show(); } }).disabled=step===0;
-      if(step<steps.length-1) ctlBtn("Next step"+XI.fwd,()=>{ step++; show(); },true);
-      else ctlBtn(XI.again+"<span>Explain again</span>",()=>{ step=0; show(); },true);
-      ctlBtn(XI.x+"<span>Close</span>",()=>{ mode="word"; show(); });
-      X.space=()=>{ if(step<steps.length-1){ step++; show(); } };
-      return; }
-    ctlBtn(mode==="break"?XI.join+"Join it":XIC.brk+"Break it",()=>{ mode=mode==="break"?"word":"break"; bBlocks=G.map((_,i)=>[i]); if(window.EQSfx) EQSfx.swish(); show(); },mode==="word");
-    ctlBtn(XIC.exp+"Explain: how to read it",()=>{ mode="explain"; step=0; show(); },true);
-    if(canStop){ const b=ctlBtn(stop?XI.play+"Read on":OCT+"Stop here (Waqf)",()=>{ stop=!stop; if(window.EQSfx) EQSfx.stop(); build(); }); b.classList.toggle("stopon",stop); }
-    X.space=()=>{ mode="explain"; step=0; show(); };
-  }
-  if(!window.__yRS){ window.__yRS=1; addEventListener("resize",()=>{ const f=window.__yRedraw; if(f) f(); }); }
-  window.__yRedraw=()=>{ if(document.contains(xBody.querySelector(".yh3"))) show(); };
-  build();
-}
-window.XT={y:arg=>yHelp(arg), z:arg=>{ const [w,s,tag]=arg.split("|"); yHelp(w,s,tag); }};
 setTimeout(()=>{ document.querySelectorAll(".page").forEach(pg=>{ const tw=document.createTreeWalker(pg,NodeFilter.SHOW_TEXT); let n; while((n=tw.nextNode())) if(n.nodeValue.includes("\u064C")) n.nodeValue=disp(n.nodeValue); }); },0);
 setTimeout(()=>{ document.querySelectorAll('.page[data-title="Alif-Laam"] .yc').forEach(cell=>{ const w=cell.dataset.x.slice(2), R=P2.read(w), base=cell.querySelector(".yg.base"); if(!base) return;
   const plain=!!cell.querySelector(".yplain"); base.innerHTML=R.ps.map((p,i)=>`${p.ws&&i?" ":""}<span${R.parts[i].role==="silent"?' class="ysk"':""}>${(p.jp?ZWJ:"")+p.ch+(plain?disp(p.m):"")+(p.jn?ZWJ:"")}</span>`).join(""); }); },0);
@@ -1624,7 +1124,7 @@ function showX(){
   const el=X.list[X.i], key=el.dataset.x, k=key.indexOf(":"), type=key.slice(0,k), arg=key.slice(k+1);
   document.getElementById("xCount").textContent=`Box ${X.i+1} of ${X.list.length}`;
   document.getElementById("xPrev").disabled=X.i===0; document.getElementById("xNext").disabled=X.i===X.list.length-1;
-  (({l:()=>{ const [id,sc]=arg.split(":"); if(sc) letterX(id,sc); else beginnerX(id); }, s:()=>singleX(arg), w:()=>wordX(arg,false), e:()=>wordX(arg,true), h:()=>{ const [id,h]=arg.split(":"); harakaX(id,h); }, m:()=>makhrajX(arg.split(","))})[type]||(()=>{ const f=(window.XT||{})[type]; if(f) f(arg); }))();
+  (({l:()=>{ const [id,sc]=arg.split(":"); if(sc) letterX(id,sc); else beginnerX(id); }, s:()=>singleX(arg), w:()=>wordX(arg,false), e:()=>(window.XT&&window.XT.y?window.XT.y(arg):wordX(arg,true)), h:()=>{ const [id,h]=arg.split(":"); harakaX(id,h); }, m:()=>makhrajX(arg.split(","))})[type]||(()=>{ const f=(window.XT||{})[type]; if(f) f(arg); }))();
 }
 const setTitle=h=>document.getElementById("xTitle").innerHTML=h;
 function ctlBtn(label,fn,pri){ const b=document.createElement("button"); b.className="xbtn"+(pri?" pri":""); b.innerHTML=label; b.onclick=fn; xCtl.appendChild(b); return b; }
@@ -1940,8 +1440,8 @@ fit();
 window.EQAIDA_CONFIG={api:""};
 window.EQAIDA_BOOK="part2";
 </script>
-<script src="sounds.js?v=1116220000"></script>
-<script src="practice.js?v=1116220000"></script>
+<script src="sounds.js?v=1119100000"></script>
+<script src="practice.js?v=1119100000"></script>
 <script>
 /* if this page was opened without its folder (for example straight from inside a zip), say so clearly */
 addEventListener("load",function(){ setTimeout(function(){ if(window.EQPractice||window.__SINGLE) return;

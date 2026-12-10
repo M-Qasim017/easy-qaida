@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0C3B2C">
 <title>eQaida — Interactive</title>
-<link href="fonts/fonts.css" rel="stylesheet">
-<link href="practice.css?v=1116220000" rel="stylesheet">
+<link href="fonts/fonts.css?v=4" rel="stylesheet">
+<link href="practice.css?v=1119100000" rel="stylesheet">
+<link href="wordhelp.css?v=1119100000" rel="stylesheet">
 <style>
 @page{size:148mm 210mm;margin:0}
 :root{
@@ -524,6 +525,7 @@ button{touch-action:manipulation}
   </div>
 </div>
 
+<script src="wordhelp.js?v=1119110000"></script>
 <script>
 "use strict";
 const P="var(--P)",B="var(--B)",G="var(--G)",R="var(--R)";
@@ -1054,7 +1056,7 @@ function showX(){
   const el=X.list[X.i], key=el.dataset.x, k=key.indexOf(":"), type=key.slice(0,k), arg=key.slice(k+1);
   document.getElementById("xCount").textContent=`Box ${X.i+1} of ${X.list.length}`;
   document.getElementById("xPrev").disabled=X.i===0; document.getElementById("xNext").disabled=X.i===X.list.length-1;
-  (({l:()=>{ const [id,sc]=arg.split(":"); if(sc) letterX(id,sc); else beginnerX(id); }, s:()=>singleX(arg), w:()=>wordX(arg,false), e:()=>wordX(arg,true), h:()=>{ const [id,h]=arg.split(":"); harakaX(id,h); }, m:()=>makhrajX(arg.split(","))})[type]||(()=>{ const f=(window.XT||{})[type]; if(f) f(arg); }))();
+  (({l:()=>{ const [id,sc]=arg.split(":"); if(sc) letterX(id,sc); else beginnerX(id); }, s:()=>singleX(arg), w:()=>wordX(arg,false), e:()=>(window.XT&&window.XT.y?window.XT.y(arg):wordX(arg,true)), h:()=>{ const [id,h]=arg.split(":"); harakaX(id,h); }, m:()=>makhrajX(arg.split(","))})[type]||(()=>{ const f=(window.XT||{})[type]; if(f) f(arg); }))();
 }
 const setTitle=h=>document.getElementById("xTitle").innerHTML=h;
 function ctlBtn(label,fn,pri){ const b=document.createElement("button"); b.className="xbtn"+(pri?" pri":""); b.innerHTML=label; b.onclick=fn; xCtl.appendChild(b); return b; }
@@ -1370,8 +1372,8 @@ fit();
 window.EQAIDA_CONFIG={api:""};
 window.EQAIDA_BOOK="part1";
 </script>
-<script src="sounds.js?v=1116220000"></script>
-<script src="practice.js?v=1116220000"></script>
+<script src="sounds.js?v=1119100000"></script>
+<script src="practice.js?v=1119100000"></script>
 <script>
 /* if this page was opened without its folder (for example straight from inside a zip), say so clearly */
 addEventListener("load",function(){ setTimeout(function(){ if(window.EQPractice||window.__SINGLE) return;
